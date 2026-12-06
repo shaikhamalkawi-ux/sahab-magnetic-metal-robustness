@@ -1,13 +1,15 @@
 # Sahab urban-soil magnetic susceptibility–metal robustness
 
-## Interactive research companion — public software (December 2026)
+## Sahab Soil-Metal Decision Lab 2.0 — public HTML application
 
-- **Primary interface: HTML + JavaScript.** [Browser application hub source](docs/index.html), [joint-panel planner](docs/joint-assay.html), and [prepared-extract reading planner](docs/prepared-extract.html). Download the HTML files together and open `index.html` locally; no Python, Colab, account or installation is required. The intended public GitHub Pages URL is https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/ once Pages is enabled (main /docs) and deployment verified.
-- **Scientific reproduction only (Python):** [fixed-audit calculation notebook](https://colab.research.google.com/github/shaikhamalkawi-ux/sahab-magnetic-metal-robustness/blob/main/app/Sahab_Decision_Demo.ipynb). This is a reproducibility example, not the primary application interface. Google sign-in may be required to execute.
-- [Application instructions and scope](app/README.md).
-- **[Public-input EP81 replay](supplementary/EP81_public/README.md)** — code and complete aggregate settings for the related, already-public Mafraq archive, including unfavorable outcomes. The original workbook remains at its attributed source.
+**[Launch the public application](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/)** — HTML + JavaScript in the browser; no Python runtime, login or installation needed.
 
-The two HTML planning prototypes use synthetic examples and do not publish private source-holder observations. They are research tools, not validated laboratory or environmental safety software. The earlier V34 and R4 archive remains frozen. The current expanded Environments author-review draft is held privately, and its final author approval, rights and journal submission are not inferred from this software release. No manuscript publication is implied. The historical status narrative below is retained for provenance and does not identify the current expanded draft.
+- [Fixed random audit and pre-assay zero-hit planning](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/): example, confidence sensitivity, charts and downloadable reports.
+- [Iron adjustment and target robustness](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/target-robustness.html): public 48-row Sahab N4 example, synthetic example, local CSV import, signed extrema and witnesses.
+- [Joint chemical-assay planner](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/joint-assay.html) and [prepared-extract reading planner](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/prepared-extract.html): guided synthetic examples, fixed plans and decision ledgers.
+- [Application instructions and tests](app/README.md); [public-input Mafraq replay](supplementary/EP81_public/README.md). Python is retained for scientific reproduction only; see [fixed-audit notebook](app/Sahab_Decision_Demo.ipynb) and the frozen historical archives below.
+
+The new browser tests and independent numerical comparisons are documented in [QA_v2.json](app/QA_v2.json). These tools implement scoped retrospective or hypothetical calculations, not validated laboratory deployment, contamination or safety certification. The existing public example is a six-column subset of the attributed V34 archive. No new private source-holder records or draft manuscript are published. The current expanded Environments author-review draft is private, not submitted, and is not represented by the historical approval narrative below.
 
 ---
 

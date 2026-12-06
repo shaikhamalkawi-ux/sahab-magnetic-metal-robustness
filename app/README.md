@@ -1,12 +1,26 @@
-# Sahab interactive research companion
+# Sahab Soil-Metal Decision Lab 2.0
 
-HTML + JavaScript is the primary application interface. The standalone HTML files implement two previously developed research prototypes. Python is retained for scientific reproduction and verification only. They contain only the original computational logic and synthetic training examples, not private source-holder matrices. No external script dependencies or network requests are used by the calculators. They are not validated laboratory software.
+**Primary public application:** https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/
 
-- **Quick calculator and application hub:** `index.html` (the exact fixed-look union-count calculation from EP77).
-- **Joint assay planner:** `joint-assay.html` (unchanged EP77 HTML; synthetic full-panel and second-stage examples).
-- **Prepared-extract reading planner:** `prepared-extract.html` (unchanged EP79 HTML; four synthetic specimens, two elements, positive/negative/HOLD decisions).
-- **[Python scientific reproduction notebook](https://colab.research.google.com/github/shaikhamalkawi-ux/sahab-magnetic-metal-robustness/blob/main/app/Sahab_Decision_Demo.ipynb):** editable counts, exact Python integer calculation, no data download; a Google account may be needed to run it.
+The browser application is HTML + JavaScript, with no Python runtime, account, server-side calculations or external script dependencies. Open the Pages site, or download the four `docs/*.html` files together and open `index.html` locally. Python is reserved for scientific reproduction and verification. Pages serves the public static files; the application does not send entered measurements to a server.
 
-If a GitHub Pages deployment is enabled, the public browser hub is https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/ . Until that deployment is confirmed, download the HTML files from `docs/` together and open `index.html` locally. The notebook is reserved for reproducibility and is not required for using the HTML interface. For the complete historical public numerical baseline, see the repository's existing `release/` and `supplementary/` directories. The app implements the fixed-look union-count audit and prepared-extract reading-order decision; it does not rerun all historical results or extend their scope.
+## Choose one task
 
-No private Zagreb data, raw restricted source matrices, manuscript drafts, or private replay fixtures are included. Public data already in the archive retain their original source rights and attribution. This is not a blanket licence for third-party data.
+| Tool | Ready-to-run example | Output |
+|---|---|---|
+| [Fixed audit and zero-hit planning](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/) | R=36, a=12, x=0, nominal 95%; target upper count=2 | Upper count 6 of 24 unassayed, confidence sensitivity, design-weighted estimate, planning minimum 23 conditional on zero hits, charts, CSV/JSON and print |
+| [Iron and target robustness](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/target-robustness.html) | Existing public V34 Sahab N4, 48 matched rows, or synthetic table | Raw and linearly Fe-adjusted signed correlation ranges, per-target and equal-coefficient correlations, extremizing witnesses, local CSV input, JSON/CSV and print |
+| [Joint chemical-assay planner](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/joint-assay.html) | Synthetic full panel or second-stage example | Freeze one plan, specimen list, per-endpoint and union count report, workload ledger |
+| [Prepared-extract reading planner](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/prepared-extract.html) | One-click complete synthetic example | Next-reading queue, positive/below-threshold/HOLD decisions, actual reading counts, CSV/JSON log |
+
+Use the fixed audit only with a predeclared finite remainder, one uniform draw without replacement, complete binary classification and no substitution. The zero-hit planning minimum is conditional, not an adaptive stopping rule. The prepared-extract prototype assumes all extracts already prepared, compatible prior quantities and valid declared uncertainty intervals. No concentration reconstruction, environmental clearance, mandated-assay omission, field efficacy or measured cost savings are claimed.
+
+## Numerical robustness page
+
+The N4 example is an already-public six-column subset of [V34 Sahab48_primary.csv at the historical commit](https://github.com/shaikhamalkawi-ux/sahab-magnetic-metal-robustness/blob/be01aec88b37efa830103fde2ed42da91b05dc77/release/data/Sahab48_primary.csv), source Git blob `6e7a7bf8092ec635a2e2177332005cae85445b12`. It preserves row order and decimal text for Large_Xin (renamed magnetic), Fe, Mn, Cu, Ni and Zn. Sample IDs and activity labels are excluded. N4 does not include Pb. Source attribution and applicable rights: [V34 crosswalk](../release/docs/SOURCE_RIGHTS_AND_CROSSWALK.md). No new raw records, private source-holder matrices or manuscript draft are redistributed.
+
+The browser computes signed finite-table extrema using centered and optionally Fe-residualized columns, column normalization, and all nonempty active faces with reorthogonalized QR solves. It admits at most 8 target columns and 2,000 complete rows, conservatively rejects ill-conditioned matrices, and returns approximate numerical extrema, not source-error enclosures, interval certificates or inference on new sites. Witnesses are not recommended pollution indices. For the full historical analysis use the frozen [Python reference](../release/code/target_family_robustness.py), [release guide](../release/README.md), and [fixed-audit reproduction notebook](Sahab_Decision_Demo.ipynb).
+
+## Verification
+
+Run `python app/test_decision_lab_v2.py` with NumPy, SciPy and Playwright plus Chromium (`CHROMIUM` may specify its executable). This public test uses only the embedded permitted example and synthetic tables; it independently enumerates finite-population probabilities, verifies minimal fixed audit sizes, compares browser target ranges and witness values against SciPy NNLS, and exercises the four browser tools. See [QA_v2.json](QA_v2.json). The historical v1 QA and test remain archived; use the v2 test for the current pages. These are numerical and browser regression checks, not physical laboratory or field validation. No blanket licence is asserted over third-party data.

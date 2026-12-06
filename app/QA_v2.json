@@ -1,0 +1,101 @@
+{
+  "version": "Decision Lab 2.0",
+  "checks": [
+    "default fixed-audit and planned design",
+    "stale report invalidated; one-hit audit",
+    "23-assay case",
+    "invalid audit rejected",
+    "example reset",
+    "audit JSON export",
+    "audit CSV export",
+    "planning JSON export",
+    "zero-count design",
+    "independent exact finite-population enumeration",
+    "independent minimum-size enumeration",
+    "702/702 unchanged original engine parity",
+    "demoPanel end-to-end",
+    "demoStage end-to-end",
+    "prepared-extract one-click complete synthetic case, HOLD retained",
+    "prepared-extract JSON save",
+    "prepared-extract restore parity",
+    "public 48-row N4 endpoint and witness verification",
+    "synthetic case reference parity",
+    "96 independent synthetic full-rank reference comparisons (both adjustments, endpoints, singles, equal and witness values)",
+    "7 malformed or ill-conditioned target cases rejected",
+    "target JSON export",
+    "target CSV export",
+    "local CSV upload and stale-result handling",
+    "index.html mobile no horizontal page overflow",
+    "target-robustness.html mobile no horizontal page overflow",
+    "joint-assay.html mobile no horizontal page overflow",
+    "prepared-extract.html mobile no horizontal page overflow",
+    "no browser script errors"
+  ],
+  "pass": 29,
+  "exact_count_reference_cases": 3933,
+  "minimum_audit_reference_cases": 2106,
+  "original_EP77_engine_cases": 702,
+  "target_reference_tables": 98,
+  "target_reference_max_abs_error": 6.661338147750939e-16,
+  "public_N4": {
+    "n": 48,
+    "targets": [
+      "Mn",
+      "Cu",
+      "Ni",
+      "Zn"
+    ],
+    "magnetic_fe": 0.7918160293179595,
+    "raw": {
+      "min": 0.10379600172715985,
+      "max": 0.2656468391535308,
+      "min_weights": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "max_weights": [
+        0.26999819162468963,
+        0,
+        0.29433059334138856,
+        0.43567121503392187
+      ],
+      "single": [
+        0.10379600172715983,
+        0.10817037114074807,
+        0.23660867067992825,
+        0.19041159013384834
+      ],
+      "equal": 0.2389022437352506,
+      "faces": 15,
+      "condition_upper_bound": 4.879686723648872
+    },
+    "adjusted": {
+      "min": -0.07645104796871698,
+      "max": 0.038427176185687556,
+      "min_weights": [
+        0.3878741004448944,
+        0,
+        0.6121258995551055,
+        0
+      ],
+      "max_weights": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "single": [
+        -0.023273128350073606,
+        0.03842717618568755,
+        -0.07363687919803943,
+        0.020806609693763217
+      ],
+      "equal": -0.031686755989610266,
+      "faces": 15,
+      "condition_upper_bound": 4.862392673875229
+    }
+  },
+  "scope": "Offline in-memory Chromium plus independent Python integer enumeration and SciPy NNLS projection checks. Not a live Pages HTTP or laboratory validation."
+}
