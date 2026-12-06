@@ -1,5 +1,18 @@
 # Sahab urban-soil magnetic susceptibility–metal robustness
 
+## Interactive research companion — public software (December 2026)
+
+- **[Run the quick fixed-audit example in Google Colab](https://colab.research.google.com/github/shaikhamalkawi-ux/sahab-magnetic-metal-robustness/blob/main/app/Sahab_Decision_Demo.ipynb)** (public notebook; Google sign-in may be required to execute).
+- **[Application files and instructions](app/README.md)** — [browser hub HTML](docs/index.html), [joint-panel planner](docs/joint-assay.html), and [prepared-extract reading planner](docs/prepared-extract.html). Download the HTML files and open locally, or use the notebook. The intended GitHub Pages URL is https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/ after the repository's Pages publishing source is enabled (main /docs) and the deployment verified.
+- **[Public-input EP81 replay](supplementary/EP81_public/README.md)** — code and complete aggregate settings for the related, already-public Mafraq archive, including unfavorable outcomes. The original workbook remains at its attributed source.
+
+The two HTML planning prototypes use synthetic examples and do not publish private source-holder observations. They are research tools, not validated laboratory or environmental safety software. The earlier V34 and R4 archive remains frozen. The current expanded Environments author-review draft is held privately, and its final author approval, rights and journal submission are not inferred from this software release. No manuscript publication is implied. The historical status narrative below is retained for provenance and does not identify the current expanded draft.
+
+---
+
+## Historical archive and status record
+
+
 Research archive for Sahab urban-soil magnetic susceptibility/metal evidence. The active author-review manuscript is titled **Before Using Magnetic Susceptibility as a Soil-Metal Proxy: Iron Adjustment and Target Robustness in Sahab, Jordan**. The frozen V34 reproducibility archive and its historical title remain unchanged.
 
 **Scientific baseline:** The public V34 computational archive remains frozen. **Current manuscript:** *Environments* (MDPI) **S20R23–R4, author-approved on 23 November 2026**. The 26-page main article and 17-page supplement (43 combined) contain 64 cited references, 9 numbered equations, 8 main tables, 5 main figures plus Figure S1. The author explicitly confirmed approval of the R4 addition on behalf of the authors, following confirmation that all seven authors approved the paper; no seven individually signed records were inspected here. The manuscript is **not submitted or accepted**. No publisher-template manuscript PDF or LaTeX source is posted publicly, and no Sahab Zenodo DOI is asserted.

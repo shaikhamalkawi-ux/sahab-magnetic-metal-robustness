@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "offline document default 6 of 24",
+    "one hit gives 9",
+    "23 audit gives 2",
+    "invalid input rejected",
+    "restore example",
+    "hub joint link target and HTML load",
+    "702/702 exact agreement with EP77 engine",
+    "joint panel synthetic end-to-end",
+    "second-stage synthetic end-to-end",
+    "prepared-extract in-memory synthetic decisions and missing rejection",
+    "prepared-extract JSON export",
+    "prepared-extract restore parity",
+    "mobile planner layout",
+    "mobile hub layout",
+    "no browser script errors"
+  ],
+  "pass": 15,
+  "quick_engine_parity": 702,
+  "scope": "Offline in-memory Chromium; local HTTP navigation blocked by environment policy. Not public Pages deployment, direct-file launch or laboratory validation."
+}

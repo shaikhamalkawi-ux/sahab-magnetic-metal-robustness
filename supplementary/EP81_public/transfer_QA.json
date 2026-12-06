@@ -1,0 +1,62 @@
+{
+  "settings": 45,
+  "specimen_replays": 1341,
+  "permutation_cost_checks": 22626,
+  "wrong_labels": 0,
+  "ratio_wins": 35,
+  "ratio_ties": 1,
+  "ratio_losses": 9,
+  "primary_N3_quarter": [
+    {
+      "scope": "N3_all32",
+      "N": 32,
+      "J": 3,
+      "K": 2,
+      "threshold": "quarter",
+      "positive": 17,
+      "prefix_certified": 0,
+      "complete": 96.0,
+      "unresolved_full": 96.0,
+      "alphabetical": 71.0,
+      "uniform": 73.66666666666667,
+      "prefix_ratio": 78.0,
+      "oracle": 62.0,
+      "ratio_minus_alpha": 7.0,
+      "ratio_gain_vs_alpha_pct": -9.859154929577464
+    },
+    {
+      "scope": "N3_all32",
+      "N": 32,
+      "J": 3,
+      "K": 3,
+      "threshold": "quarter",
+      "positive": 16,
+      "prefix_certified": 11,
+      "complete": 96.0,
+      "unresolved_full": 63.0,
+      "alphabetical": 56.0,
+      "uniform": 57.333333333333336,
+      "prefix_ratio": 53.0,
+      "oracle": 53.0,
+      "ratio_minus_alpha": -3.0,
+      "ratio_gain_vs_alpha_pct": 5.357142857142857
+    },
+    {
+      "scope": "N3_all32",
+      "N": 32,
+      "J": 3,
+      "K": 4,
+      "threshold": "quarter",
+      "positive": 19,
+      "prefix_certified": 3,
+      "complete": 96.0,
+      "unresolved_full": 87.0,
+      "alphabetical": 68.0,
+      "uniform": 69.0,
+      "prefix_ratio": 65.0,
+      "oracle": 55.0,
+      "ratio_minus_alpha": -3.0,
+      "ratio_gain_vs_alpha_pct": 4.411764705882353
+    }
+  ]
+}
