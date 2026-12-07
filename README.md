@@ -1,5 +1,9 @@
 # Sahab urban-soil magnetic susceptibility–metal robustness
 
+## ENV12 technical companion
+
+The expanded author-review manuscript is supported by an [ENV12 technical companion](supplementary/ENV12/README.md), which brings together public reproduction procedures, input provenance, output definitions and the manuscript/supplement/repository content map. The companion links a fixed computational snapshot and keeps the historical numerical releases unchanged.
+
 ## Sahab Soil-Metal Decision Lab 2.0 — public HTML application
 
 **[Launch the public application](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/)** — HTML + JavaScript in the browser; no Python runtime, login or installation needed.
