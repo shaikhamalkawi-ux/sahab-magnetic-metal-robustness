@@ -1,0 +1,422 @@
+{
+  "schema": "SAHAB_MEAN_REPORT_1",
+  "training": true,
+  "config": {
+    "batch": "Synthetic training \u2014 not field data",
+    "endpoint": "Zn (invented endpoint)",
+    "unit": "mg/kg dry soil (synthetic)",
+    "N": 48,
+    "b": 24,
+    "design": "srs"
+  },
+  "mean": 11.596666666666666,
+  "design_variance_estimate": 0.07307004830917874,
+  "sampling_se": 0.27031472085178554,
+  "groups": [
+    {
+      "group": 1,
+      "N": 48,
+      "n": 24,
+      "mean": 11.596666666666666,
+      "sample_variance": 3.5073623188405794,
+      "design_variance_estimate": 0.07307004830917874
+    }
+  ],
+  "scope": "Design-based estimate for the declared finite roster, complete return. No measurement-error or confidence-interval claim.",
+  "plan": {
+    "schema": "SAHAB_MEAN_PLAN_1",
+    "config": {
+      "batch": "Synthetic training \u2014 not field data",
+      "endpoint": "Zn (invented endpoint)",
+      "unit": "mg/kg dry soil (synthetic)",
+      "requested": "srs",
+      "b": 24,
+      "aux_name": "",
+      "basis": "",
+      "cap_bp": 0,
+      "training": true,
+      "roster": [
+        {
+          "id": "DEMO01",
+          "aux": 6
+        },
+        {
+          "id": "DEMO02",
+          "aux": 6.1
+        },
+        {
+          "id": "DEMO03",
+          "aux": 6.2
+        },
+        {
+          "id": "DEMO04",
+          "aux": 6.3
+        },
+        {
+          "id": "DEMO05",
+          "aux": 6.4
+        },
+        {
+          "id": "DEMO06",
+          "aux": 6.5
+        },
+        {
+          "id": "DEMO07",
+          "aux": 6.6
+        },
+        {
+          "id": "DEMO08",
+          "aux": 6.7
+        },
+        {
+          "id": "DEMO09",
+          "aux": 6.8
+        },
+        {
+          "id": "DEMO10",
+          "aux": 6.9
+        },
+        {
+          "id": "DEMO11",
+          "aux": 7
+        },
+        {
+          "id": "DEMO12",
+          "aux": 7.1
+        },
+        {
+          "id": "DEMO13",
+          "aux": 7.2
+        },
+        {
+          "id": "DEMO14",
+          "aux": 7.3
+        },
+        {
+          "id": "DEMO15",
+          "aux": 7.4
+        },
+        {
+          "id": "DEMO16",
+          "aux": 7.5
+        },
+        {
+          "id": "DEMO17",
+          "aux": 7.6
+        },
+        {
+          "id": "DEMO18",
+          "aux": 6
+        },
+        {
+          "id": "DEMO19",
+          "aux": 6.1
+        },
+        {
+          "id": "DEMO20",
+          "aux": 6.2
+        },
+        {
+          "id": "DEMO21",
+          "aux": 6.3
+        },
+        {
+          "id": "DEMO22",
+          "aux": 6.4
+        },
+        {
+          "id": "DEMO23",
+          "aux": 6.5
+        },
+        {
+          "id": "DEMO24",
+          "aux": 6.6
+        },
+        {
+          "id": "DEMO25",
+          "aux": 6.7
+        },
+        {
+          "id": "DEMO26",
+          "aux": 6.8
+        },
+        {
+          "id": "DEMO27",
+          "aux": 6.9
+        },
+        {
+          "id": "DEMO28",
+          "aux": 7
+        },
+        {
+          "id": "DEMO29",
+          "aux": 7.1
+        },
+        {
+          "id": "DEMO30",
+          "aux": 7.2
+        },
+        {
+          "id": "DEMO31",
+          "aux": 7.3
+        },
+        {
+          "id": "DEMO32",
+          "aux": 7.4
+        },
+        {
+          "id": "DEMO33",
+          "aux": 7.5
+        },
+        {
+          "id": "DEMO34",
+          "aux": 7.6
+        },
+        {
+          "id": "DEMO35",
+          "aux": 6
+        },
+        {
+          "id": "DEMO36",
+          "aux": 6.1
+        },
+        {
+          "id": "DEMO37",
+          "aux": 6.2
+        },
+        {
+          "id": "DEMO38",
+          "aux": 6.3
+        },
+        {
+          "id": "DEMO39",
+          "aux": 6.4
+        },
+        {
+          "id": "DEMO40",
+          "aux": 6.5
+        },
+        {
+          "id": "DEMO41",
+          "aux": 6.6
+        },
+        {
+          "id": "DEMO42",
+          "aux": 6.7
+        },
+        {
+          "id": "DEMO43",
+          "aux": 6.8
+        },
+        {
+          "id": "DEMO44",
+          "aux": 6.9
+        },
+        {
+          "id": "DEMO45",
+          "aux": 7
+        },
+        {
+          "id": "DEMO46",
+          "aux": 7.1
+        },
+        {
+          "id": "DEMO47",
+          "aux": 7.2
+        },
+        {
+          "id": "DEMO48",
+          "aux": 7.3
+        }
+      ]
+    },
+    "layout": {
+      "effective": "srs",
+      "groups": [
+        {
+          "ids": [
+            "DEMO01",
+            "DEMO02",
+            "DEMO03",
+            "DEMO04",
+            "DEMO05",
+            "DEMO06",
+            "DEMO07",
+            "DEMO08",
+            "DEMO09",
+            "DEMO10",
+            "DEMO11",
+            "DEMO12",
+            "DEMO13",
+            "DEMO14",
+            "DEMO15",
+            "DEMO16",
+            "DEMO17",
+            "DEMO18",
+            "DEMO19",
+            "DEMO20",
+            "DEMO21",
+            "DEMO22",
+            "DEMO23",
+            "DEMO24",
+            "DEMO25",
+            "DEMO26",
+            "DEMO27",
+            "DEMO28",
+            "DEMO29",
+            "DEMO30",
+            "DEMO31",
+            "DEMO32",
+            "DEMO33",
+            "DEMO34",
+            "DEMO35",
+            "DEMO36",
+            "DEMO37",
+            "DEMO38",
+            "DEMO39",
+            "DEMO40",
+            "DEMO41",
+            "DEMO42",
+            "DEMO43",
+            "DEMO44",
+            "DEMO45",
+            "DEMO46",
+            "DEMO47",
+            "DEMO48"
+          ],
+          "b": 24
+        }
+      ],
+      "gamma_num": "1",
+      "gamma_den": "1"
+    },
+    "draws": [
+      [
+        "DEMO01",
+        "DEMO02",
+        "DEMO05",
+        "DEMO06",
+        "DEMO09",
+        "DEMO10",
+        "DEMO12",
+        "DEMO13",
+        "DEMO14",
+        "DEMO16",
+        "DEMO17",
+        "DEMO23",
+        "DEMO24",
+        "DEMO26",
+        "DEMO28",
+        "DEMO30",
+        "DEMO33",
+        "DEMO36",
+        "DEMO37",
+        "DEMO38",
+        "DEMO39",
+        "DEMO43",
+        "DEMO44",
+        "DEMO46"
+      ]
+    ],
+    "created_utc": "2026-12-08T18:11:07.850Z",
+    "scope": "Randomized once; save in laboratory-controlled records. No authentication of the plan."
+  },
+  "measurements": [
+    {
+      "id": "DEMO01",
+      "value": 10.86
+    },
+    {
+      "id": "DEMO02",
+      "value": 8.52
+    },
+    {
+      "id": "DEMO05",
+      "value": 11.9
+    },
+    {
+      "id": "DEMO06",
+      "value": 9.56
+    },
+    {
+      "id": "DEMO09",
+      "value": 12.94
+    },
+    {
+      "id": "DEMO10",
+      "value": 10.6
+    },
+    {
+      "id": "DEMO12",
+      "value": 11.12
+    },
+    {
+      "id": "DEMO13",
+      "value": 8.78
+    },
+    {
+      "id": "DEMO14",
+      "value": 11.64
+    },
+    {
+      "id": "DEMO16",
+      "value": 12.16
+    },
+    {
+      "id": "DEMO17",
+      "value": 9.82
+    },
+    {
+      "id": "DEMO23",
+      "value": 11.38
+    },
+    {
+      "id": "DEMO24",
+      "value": 14.24
+    },
+    {
+      "id": "DEMO26",
+      "value": 9.56
+    },
+    {
+      "id": "DEMO28",
+      "value": 10.08
+    },
+    {
+      "id": "DEMO30",
+      "value": 10.6
+    },
+    {
+      "id": "DEMO33",
+      "value": 13.98
+    },
+    {
+      "id": "DEMO36",
+      "value": 12.16
+    },
+    {
+      "id": "DEMO37",
+      "value": 15.02
+    },
+    {
+      "id": "DEMO38",
+      "value": 12.68
+    },
+    {
+      "id": "DEMO39",
+      "value": 10.34
+    },
+    {
+      "id": "DEMO43",
+      "value": 11.38
+    },
+    {
+      "id": "DEMO44",
+      "value": 14.24
+    },
+    {
+      "id": "DEMO46",
+      "value": 14.76
+    }
+  ]
+}

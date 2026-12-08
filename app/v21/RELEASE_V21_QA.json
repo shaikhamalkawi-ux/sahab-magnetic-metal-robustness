@@ -1,0 +1,33 @@
+{
+  "pass": 26,
+  "checks": [
+    "48-row XLSX parity shared=True compressed=True",
+    "48-row XLSX parity shared=True compressed=False",
+    "48-row XLSX parity shared=False compressed=True",
+    "48-row XLSX parity shared=False compressed=False",
+    "text ID and zero preserved",
+    "reject duplicate ID",
+    "reject ND",
+    "reject negative",
+    "reject missing cell",
+    "reject formula",
+    "reject styled numeric",
+    "reject numeric ID",
+    "reject multiple sheets",
+    "reject hidden sheet",
+    "reject hidden row",
+    "reject merged cells",
+    "reject external part",
+    "reject external target",
+    "reject malformed zip",
+    "reject wrong header",
+    "reject third column",
+    "saved replay exact draw mean and SE",
+    "XLSX returned chemistry through UI",
+    "invalid XLSX clears stale report",
+    "XLSX roster clears preview and permits a new frozen plan",
+    "bad roster clears stale preview"
+  ],
+  "browser_errors": [],
+  "scope": "In-memory Chromium; synthetic OOXML fixtures and exact prior synthetic draw. Not human or field testing."
+}

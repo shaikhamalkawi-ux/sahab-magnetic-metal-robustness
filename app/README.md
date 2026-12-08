@@ -1,3 +1,13 @@
+# Sahab Soil-Metal Decision Lab 2.1
+
+**Guided entry:** [Arabic](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/start.html) · [English](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/start-en.html)
+
+Decision Lab 2.1 adds a decision-led guide and a finite-batch mean planner, preserving the four 2.0 computational engines. Open the guided entry or download all `docs/*.html` files and open `start.html` or `start-en.html`. No Python or account is required for the browser calculations. New mean planner: one endpoint, 2–500 records, fixed sample, complete return. SRS is default. Rank strata require a predeclared auxiliary and justification, with an exact geometry-based loss ceiling. The fixed synthetic replay returns 24 of 48 assays, mean 11.5966666667 mg/kg, sampling SE 0.2703147209 mg/kg. The new-draw synthetic example varies with the draw. Neither example is field evidence.
+
+The mean planner accepts CSV/TSV/paste and limited local XLSX: one visible unfiltered sheet, contiguous literal cells, text IDs, General-format numerical cells, no hidden/merged cells or formulas, max 500 data rows and 1 MB file. Invalid imports clear stale results; no automatic unit correction or imputation. The legacy tools retain their existing CSV input. No data is submitted to a remote calculation service. Test and example materials for the new mean planner are in `app/v21/`. The 2.0 engine guide below remains valid. A user study and laboratory approval have not been completed; the companion is not validated laboratory software.
+
+---
+
 # Sahab Soil-Metal Decision Lab 2.0
 
 **Primary public application:** https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/

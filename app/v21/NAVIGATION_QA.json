@@ -1,0 +1,11 @@
+{
+  "pass": 5,
+  "checks": [
+    "English guide mobile layout",
+    "relative link targets start.html",
+    "relative link targets start-en.html",
+    "relative link targets mean-estimator.html",
+    "relative link targets index.html"
+  ],
+  "local_file_navigation": "HOLD Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/sahab_release_work/pilot/docs/start.html\nCall log:\n  - navigating to \"file:///mnt/data/sahab_release_work/pilot/docs/start.html\", waiting until \"load\"\n"
+}
