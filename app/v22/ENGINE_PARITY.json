@@ -1,0 +1,48 @@
+{
+  "all_script_blocks_identical": true,
+  "files": {
+    "index.html": {
+      "script_sha256": [
+        "bbf591ea4dc7f9eb13fb2d675cc62ff633eae886509ed0c7585279dbdb69e8a9"
+      ],
+      "whole_file_unchanged": false
+    },
+    "joint-assay.html": {
+      "script_sha256": [
+        "9aea446c002a1a2c2583b3d51327ae769543b529e5e4be5e6b12c3f25f0950c6",
+        "893f7893bcbf35455c014e5f94050f9a9eae32d719a6dbdc0129293b5be0304c"
+      ],
+      "whole_file_unchanged": true
+    },
+    "mean-estimator.html": {
+      "script_sha256": [
+        "4be0e3f54a54b2161168e2b544ba6f7cb9d671d8c2ccdbf6ab9e00ee617f5f1f"
+      ],
+      "whole_file_unchanged": false
+    },
+    "prepared-extract.html": {
+      "script_sha256": [
+        "e293d1673e5510ae998ff97e3fa2185525f9ef9aa15623764b1221c6013862a9",
+        "cea9af63cb84c9f7593137909086956657964939884e5673ea1695e847a3de37"
+      ],
+      "whole_file_unchanged": true
+    },
+    "start-en.html": {
+      "script_sha256": [],
+      "whole_file_unchanged": false
+    },
+    "start.html": {
+      "script_sha256": [
+        "298fbade2a121935dbde494db8b8fb128a8388672c137685b62a153b97a60bd8"
+      ],
+      "whole_file_unchanged": false
+    },
+    "target-robustness.html": {
+      "script_sha256": [
+        "2421ad2b92de9693d401bbd18989b76b57a90192b7205e8ac23c2e9c55cf502e",
+        "d3fb6bfe31a0013110e9232d3261a0b6fd68a0ccb08926950906de88d578c16e"
+      ],
+      "whole_file_unchanged": true
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "checks": [
+    "training roster and exact selected IDs agree with frozen plan",
+    "start.html four real downloads, byte-identical",
+    "start-en.html four real downloads, byte-identical",
+    "mean-estimator.html four real downloads, byte-identical",
+    "downloaded roster imports through UI, exact 48 rows",
+    "header-only blank template is not accepted as completed data",
+    "downloaded frozen plan restores without redraw",
+    "downloaded chemistry imports, exact mean and SE",
+    "reject missing result and clear stale result",
+    "reject substituted ID and clear stale result",
+    "reject numeric styled and clear stale result",
+    "valid file restores same report after each invalid input",
+    "saved example replay equals downloaded plan/results",
+    "Arabic guide viewport 390px no horizontal overflow",
+    "Arabic guide viewport 1150px no horizontal overflow"
+  ],
+  "pass": 15,
+  "browser_errors": [],
+  "mean": 11.596666666666666,
+  "sampling_se": 0.27031472085178554,
+  "scope": "Offline Chromium, actual distributed files, synthetic data only; no human or field validation",
+  "sha256": {
+    "Sahab_Training_Roster_48_SYNTHETIC.xlsx": "0a55b1ca9280b2bd6d2bc3fb1eafdabe3be227925a2f4c9ad707c59e27678366",
+    "Sahab_Blank_Roster.xlsx": "8e13b2bc55c3eea30deafbc38df983bcd344f0a63928b28cf0f81a6265485312",
+    "Sahab_Training_Lab_Results_24_SYNTHETIC.xlsx": "ac9327d5d31ff7085991a2c3f247febf791fa8242153d716f37e7eb99c06a488",
+    "Sahab_Training_Fixed_Plan_SYNTHETIC.json": "418d2c8636b2b429fe6d6e5d395f9fd0e3f163378b7c62cbdbb2e396a14faa88"
+  }
+}

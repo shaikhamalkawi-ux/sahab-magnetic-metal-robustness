@@ -1,3 +1,9 @@
+# Sahab Soil-Metal Decision Lab 2.2
+
+Downloadable Excel training roster, blank roster and selected laboratory results, plus the saved JSON plan, are available from the Arabic and English guides and mean planner. The calculation/import scripts are unchanged. See [release notes](v22/README.md) and [QA](v22/QA.json). The synthetic fixed result remains 11.5966666667 mg/kg with sampling SE 0.2703147209 mg/kg.
+
+---
+
 # Sahab Soil-Metal Decision Lab 2.1
 
 **Guided entry:** [Arabic](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/start.html) · [English](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/start-en.html)
