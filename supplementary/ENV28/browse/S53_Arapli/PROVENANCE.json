@@ -1,0 +1,13 @@
+{
+  "original_closure_sha256": "6e77dc49311a7244245fb7f380ca4312697eb2b4c8238d0d2c935497cb985223",
+  "original_manifest_payloads_checked": 9,
+  "exact_preserved_files": {
+    "Ara_XRF.tab.tsv": "7070b28a3e10bf6d4ddb9dbcdae5375fcb5b9dc120d36f67a4983eb0348582bb",
+    "Ara_sediment_analyses.tab.tsv": "96e2a959951801acd7c06ba4c1608cac02b69af5af19ebef38e96b661dea3075",
+    "Starke_et-al_2025_Ara.zip": "adc243172243075273a61a46af743dcb6a0659da91985df544c278b6163f43d4",
+    "check_sources.py": "4bfcccdaaef79a485c0910b89cc14de1d1464f91edc7ccdc44eaf04353e0fb10",
+    "QA.json": "00df37c307c11437d62da02a3f67fc12774c27c0da9ca82586cb9f13e3c929d0",
+    "PHYSICAL_CROSSWALK.csv": "e5f5ad58ffcbad522ddcb25b08d3ea19e4fcea0420da2c0f1666f0e16cea3ce6"
+  },
+  "scope": "Arapli coding/unit audit only; no private draft/response, no corrections or data admission"
+}

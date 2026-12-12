@@ -1,0 +1,171 @@
+--- original/uncertainty/run.py
++++ staged/uncertainty/run.py
+@@ -3,7 +3,7 @@
+ from zipfile import ZipFile
+ import csv,io,math,json,hashlib
+ ROOT=Path(__file__).resolve().parent
+-SRC=ROOT/'McKenzie-etal_2024.zip'
++SRC=ROOT.parent/'inputs'/'McKenzie-etal_2024.zip'
+ assert hashlib.sha256(SRC.read_bytes()).hexdigest()=='2e80c21d2162b9c87e7226e7d4088166d07d50fbf460ac4495aca20da55b9a00'
+ metals=['Mn','Cu','Ni','Zn']; allmet=['Fe']+metals
+ rows=[]
+--- original/uncertainty/verify.py
++++ staged/uncertainty/verify.py
+@@ -5,7 +5,7 @@
+ from collections import defaultdict
+ import csv,io,json,hashlib
+ p=Path(__file__).parent
+-z=ZipFile(p/'McKenzie-etal_2024.zip');data=[]
++z=ZipFile(p.parent/'inputs'/'McKenzie-etal_2024.zip');data=[]
+ for name in sorted(z.namelist()):
+  if '_XRF_' not in name:continue
+  lines=z.read(name).decode('utf-8-sig').split('*/',1)[1].strip().splitlines();h=lines[0].split('\t');idx={n:i for i,n in enumerate(h)}
+@@ -48,4 +48,4 @@
+  for a,d in zip(v,r):
+   c=d[m+' [mg/kg]'];e=k*d[m+' std dev [±] (2-Sigma)'];assert max(0,c-e)<=a<=c+e
+  x=[d['MAGS [SI] (Low frequency)'] for d in r];f=[d['Fe [mg/kg]'] for d in r];q=inner(x,v,f,g,w['case']!='raw');assert q==F(w['numerator']);assert ('POS' if q>0 else 'NEG' if q<0 else 'UNRESOLVED')==w['sign'];wc+=1
+-out={'independent_exact_enclosure_checks':checks,'sign_classifications':signchecks,'feasible_exact_witnesses':wc,'source_sha256':hashlib.sha256((p/'McKenzie-etal_2024.zip').read_bytes()).hexdigest(),'scope':'Independent algebraic implementation; not independent human or metrological validation.'};(p/'INDEPENDENT_QA.json').write_text(json.dumps(out,indent=2)+'\n');print(out)
++out={'independent_exact_enclosure_checks':checks,'sign_classifications':signchecks,'feasible_exact_witnesses':wc,'source_sha256':hashlib.sha256((p.parent/'inputs'/'McKenzie-etal_2024.zip').read_bytes()).hexdigest(),'scope':'Independent algebraic implementation; not independent human or metrological validation.'};(p/'INDEPENDENT_QA.json').write_text(json.dumps(out,indent=2)+'\n');print(out)
+--- original/sign/run_fuzzy.py
++++ staged/sign/run_fuzzy.py
+@@ -3,13 +3,11 @@
+ from collections import defaultdict
+ import csv,io,zipfile,hashlib,math,json
+ P=Path(__file__).resolve().parent
+-parent=P/'Sahab_Whidbey_Uncertainty_20261210_PRIVATE.zip'
+-assert hashlib.sha256(parent.read_bytes()).hexdigest()=='6238f93967434f94bbea4e5bf4cc28bc98a9c680f383342e73b426bb605c499e'
+-with zipfile.ZipFile(parent) as z:
+- assert z.testzip() is None
+- for line in z.read('SHA256SUMS.txt').decode().splitlines():
+-  h,n=line.split(maxsplit=1);assert hashlib.sha256(z.read(n.strip().lstrip('*'))).hexdigest()==h
+- original=z.read('McKenzie-etal_2024.zip'); previous=list(csv.DictReader(io.StringIO(z.read('SIGN_BOUNDS.csv').decode())))
++original=(P.parent/'inputs'/'McKenzie-etal_2024.zip').read_bytes()
++assert hashlib.sha256(original).hexdigest()=='2e80c21d2162b9c87e7226e7d4088166d07d50fbf460ac4495aca20da55b9a00'
++prev_bytes=(P.parent/'uncertainty'/'SIGN_BOUNDS.csv').read_bytes()
++assert hashlib.sha256(prev_bytes).hexdigest()=='1fd98da1665a5ab88cdcf2f85f83f69d2cfc1c85b3955647de479eaad7ab6649'
++previous=list(csv.DictReader(io.StringIO(prev_bytes.decode())))
+ assert hashlib.sha256(original).hexdigest()=='2e80c21d2162b9c87e7226e7d4088166d07d50fbf460ac4495aca20da55b9a00'
+ metals=['Mn','Cu','Ni','Zn']; rows=[]
+ with zipfile.ZipFile(io.BytesIO(original)) as z:
+--- original/sign/verify_fuzzy.py
++++ staged/sign/verify_fuzzy.py
+@@ -4,7 +4,8 @@
+ from collections import defaultdict
+ import csv,zipfile,io,json,hashlib
+ P=Path(__file__).resolve().parent
+-with zipfile.ZipFile(P/'Sahab_Whidbey_Uncertainty_20261210_PRIVATE.zip') as z:raw=z.read('McKenzie-etal_2024.zip')
++raw=(P.parent/'inputs'/'McKenzie-etal_2024.zip').read_bytes()
++assert hashlib.sha256(raw).hexdigest()=='2e80c21d2162b9c87e7226e7d4088166d07d50fbf460ac4495aca20da55b9a00'
+ assert hashlib.sha256(raw).hexdigest()=='2e80c21d2162b9c87e7226e7d4088166d07d50fbf460ac4495aca20da55b9a00'
+ rows=[];metals=['Fe','Mn','Cu','Ni','Zn']
+ with zipfile.ZipFile(io.BytesIO(raw)) as z:
+--- original/joint/run_joint.py
++++ staged/joint/run_joint.py
+@@ -3,13 +3,11 @@
+ from collections import defaultdict
+ import csv,io,zipfile,hashlib,math,json
+ P=Path(__file__).resolve().parent
+-parent=P/'Sahab_Whidbey_Uncertainty_20261210_PRIVATE.zip'
+-assert hashlib.sha256(parent.read_bytes()).hexdigest()=='6238f93967434f94bbea4e5bf4cc28bc98a9c680f383342e73b426bb605c499e'
+-with zipfile.ZipFile(parent) as z:
+- assert z.testzip() is None
+- for line in z.read('SHA256SUMS.txt').decode().splitlines():
+-  h,n=line.split(maxsplit=1);assert hashlib.sha256(z.read(n.strip().lstrip('*'))).hexdigest()==h
+- original=z.read('McKenzie-etal_2024.zip'); previous=list(csv.DictReader(io.StringIO(z.read('SIGN_BOUNDS.csv').decode())))
++original=(P.parent/'inputs'/'McKenzie-etal_2024.zip').read_bytes()
++assert hashlib.sha256(original).hexdigest()=='2e80c21d2162b9c87e7226e7d4088166d07d50fbf460ac4495aca20da55b9a00'
++prev_bytes=(P.parent/'uncertainty'/'SIGN_BOUNDS.csv').read_bytes()
++assert hashlib.sha256(prev_bytes).hexdigest()=='1fd98da1665a5ab88cdcf2f85f83f69d2cfc1c85b3955647de479eaad7ab6649'
++previous=list(csv.DictReader(io.StringIO(prev_bytes.decode())))
+ assert hashlib.sha256(original).hexdigest()=='2e80c21d2162b9c87e7226e7d4088166d07d50fbf460ac4495aca20da55b9a00'
+ metals=['Mn','Cu','Ni','Zn']; rows=[]
+ with zipfile.ZipFile(io.BytesIO(original)) as z:
+--- original/sampling/run_sampling.py
++++ staged/sampling/run_sampling.py
+@@ -2,17 +2,16 @@
+ from fractions import Fraction as F
+ import csv,io,zipfile,hashlib,json,itertools,collections,math
+ P=Path(__file__).resolve().parent; OUT=P/'outputs'; OUT.mkdir(exist_ok=True)
+-PARENT=P/'Sahab_PANGAEA_Transfer_20261210_PRIVATE.zip'; JOINT=P/'Sahab_FuzzyJoint_20261210_PRIVATE.zip'
+-for p,h in [(PARENT,'34f1598efd0647c56e389817c80d361386cced1fc35b36360b5fbe76235724d2'),(JOINT,'5c09ccf44441e5724eca4ec4a5f8940a0729adde0852233f7a2f96a425474a26')]:
+- assert hashlib.sha256(p.read_bytes()).hexdigest()==h
+- with zipfile.ZipFile(p) as z:
+-  assert z.testzip() is None
+-  for line in z.read('SHA256SUMS.txt').decode().splitlines():
+-   h,n=line.split(maxsplit=1); assert hashlib.sha256(z.read(n.strip().lstrip('*'))).hexdigest()==h
+-with zipfile.ZipFile(PARENT) as z:
+- old=list(csv.DictReader(io.StringIO(z.read('outputs/whidbey_points.csv').decode())))
+- prior=list(csv.DictReader(io.StringIO(z.read('outputs/variance_results.csv').decode())))
+- raw=z.read('originals/McKenzie-etal_2024.zip')
++raw=(P.parent/'inputs'/'McKenzie-etal_2024.zip').read_bytes()
++assert hashlib.sha256(raw).hexdigest()=='2e80c21d2162b9c87e7226e7d4088166d07d50fbf460ac4495aca20da55b9a00'
++old_bytes=(P.parent/'inputs'/'whidbey_points.csv').read_bytes()
++assert hashlib.sha256(old_bytes).hexdigest()=='73be53d26487f62a562b4202aed3b6b31d5403f804cfe048750b72d9c17c7fb5'
++prior_bytes=(P.parent/'inputs'/'pooled_nominal_reference.csv').read_bytes()
++assert hashlib.sha256(prior_bytes).hexdigest()=='e38747fe0e4092d8dadc4d07930a22c1ce67ca242ab350683bc9d8ba76246124'
++joint_bytes=(P.parent/'joint'/'JOINT_CORRELATION.csv').read_bytes()
++assert hashlib.sha256(joint_bytes).hexdigest()=='f8844148bf99a8872d9fdd77a0b47a64cf8b33a2ad0bfffc5237108ff6915c7a'
++old=list(csv.DictReader(io.StringIO(old_bytes.decode())))
++prior=list(csv.DictReader(io.StringIO(prior_bytes.decode())))
+ assert hashlib.sha256(raw).hexdigest()=='2e80c21d2162b9c87e7226e7d4088166d07d50fbf460ac4495aca20da55b9a00'
+ metals=['Mn','Cu','Ni','Zn']; fields=['MS']+metals+[m+'_2sigma' for m in metals]; qa=collections.Counter(); rows=[]
+ with zipfile.ZipFile(io.BytesIO(raw)) as z:
+--- original/sampling/verify_sampling.py
++++ staged/sampling/verify_sampling.py
+@@ -1,3 +1,4 @@
++import hashlib
+ """Independent verification of exact certificates and feasible witnesses.
+ Uses retained parent point CSV, no imports from run_sampling. Direct finite-population
+ variance formula, subgradient verification of SSE bounds and linear inequalities.
+@@ -6,8 +7,9 @@
+ import csv,io,zipfile,collections,itertools,json,math
+ from fractions import Fraction as F
+ P=Path(__file__).resolve().parent; O=P/'outputs'; metals=['Mn','Cu','Ni','Zn']; counts=collections.Counter()
+-with zipfile.ZipFile(P/'Sahab_PANGAEA_Transfer_20261210_PRIVATE.zip') as z:
+- rows=list(csv.DictReader(io.StringIO(z.read('outputs/whidbey_points.csv').decode())))
++old_bytes=(P.parent/'inputs'/'whidbey_points.csv').read_bytes()
++assert hashlib.sha256(old_bytes).hexdigest()=='73be53d26487f62a562b4202aed3b6b31d5403f804cfe048750b72d9c17c7fb5'
++rows=list(csv.DictReader(io.StringIO(old_bytes.decode())))
+ frames={'Whidbey219':rows,'Whidbey217_strict':[r for r in rows if r['reading']]}
+ 
+ def read(n):
+--- original/loso/run_transfer.py
++++ staged/loso/run_transfer.py
+@@ -4,12 +4,12 @@
+ from parent_math import sse,group,coeff,pairs,mx,obj,root_piece
+ P=Path(__file__).resolve().parent;O=P/'outputs';O.mkdir(exist_ok=True)
+ METALS=['Mn','Cu','Ni','Zn'];Q=[F(i,20) for i in range(2,19)];POL=['SRS']+[str(q) for q in Q]; SETTINGS=[(1,F(0)),(2,F(0)),(1,F(1,2)),(1,F(1))];QA=collections.Counter()
+-parent=P/'Sahab_PANGAEA_Transfer_20261210_PRIVATE.zip';assert hashlib.sha256(parent.read_bytes()).hexdigest()=='34f1598efd0647c56e389817c80d361386cced1fc35b36360b5fbe76235724d2'
+-with zipfile.ZipFile(parent) as z:
+- assert z.testzip() is None
+- for line in z.read('SHA256SUMS.txt').decode().splitlines():
+-  h,n=line.split(maxsplit=1);assert hashlib.sha256(z.read(n.strip().lstrip('*'))).hexdigest()==h;QA['parent_manifest']+=1
+- orig=list(csv.DictReader(io.StringIO(z.read('outputs/whidbey_points.csv').decode())));raw=z.read('originals/McKenzie-etal_2024.zip')
++raw=(P.parent/'inputs'/'McKenzie-etal_2024.zip').read_bytes()
++assert hashlib.sha256(raw).hexdigest()=='2e80c21d2162b9c87e7226e7d4088166d07d50fbf460ac4495aca20da55b9a00'
++old_bytes=(P.parent/'inputs'/'whidbey_points.csv').read_bytes()
++assert hashlib.sha256(old_bytes).hexdigest()=='73be53d26487f62a562b4202aed3b6b31d5403f804cfe048750b72d9c17c7fb5'
++QA['curated_input_files']=2
++orig=list(csv.DictReader(io.StringIO(old_bytes.decode())))
+ assert hashlib.sha256(raw).hexdigest()=='2e80c21d2162b9c87e7226e7d4088166d07d50fbf460ac4495aca20da55b9a00'
+ old={r['id']:r for r in orig};rows=[]
+ with zipfile.ZipFile(io.BytesIO(raw)) as z:
+--- original/loso/verify_transfer.py
++++ staged/loso/verify_transfer.py
+@@ -1,3 +1,4 @@
++import hashlib
+ """Separate exact verifier: no imports from the primary transfer or parent mathematics.
+ Uses the archived derived table, direct variance identity, and bisection over convex
+ subgradients at breakpoints. Validates all candidate bounds and policy decisions.
+@@ -8,8 +9,9 @@
+ from collections import Counter,defaultdict
+ import csv,io,zipfile,hashlib,json,math
+ P=Path(__file__).resolve().parent; O=P/'outputs'; C=Counter(); metals=['Mn','Cu','Ni','Zn'];pols=['SRS']+[str(F(i,20)) for i in range(2,19)]
+-with zipfile.ZipFile(P/'Sahab_PANGAEA_Transfer_20261210_PRIVATE.zip') as z:
+- rows=list(csv.DictReader(io.StringIO(z.read('outputs/whidbey_points.csv').decode())))
++old_bytes=(P.parent/'inputs'/'whidbey_points.csv').read_bytes()
++assert hashlib.sha256(old_bytes).hexdigest()=='73be53d26487f62a562b4202aed3b6b31d5403f804cfe048750b72d9c17c7fb5'
++rows=list(csv.DictReader(io.StringIO(old_bytes.decode())))
+ assert len(rows)==219 and len({r['id'] for r in rows})==219
+ 
+ def read(n):

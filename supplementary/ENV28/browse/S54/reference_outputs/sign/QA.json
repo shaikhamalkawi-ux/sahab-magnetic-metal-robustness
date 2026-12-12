@@ -1,0 +1,12 @@
+{
+  "parent_grid_comparisons": 96,
+  "nested_checks": 240,
+  "feasible_boundary_checks": 32,
+  "exact_projection_checks": 6,
+  "bisection_checks": 64,
+  "scores": 48,
+  "alpha_cut_rows": 288,
+  "source_rows": 219,
+  "strict_rows": 217,
+  "model": "Illustrative bounded non-interactive possibilistic model, NOT metrologically calibrated; no MS error model."
+}

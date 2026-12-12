@@ -1,0 +1,702 @@
+{
+  "source": {
+    "Whidbey": {
+      "XRF_rows": 219,
+      "distinct_source_names": 219,
+      "missing_reading_number_rows": 2,
+      "duplicate_nonblank_reading_numbers": 0,
+      "strict_rows": 217,
+      "group_counts": {
+        "Cliffside": 29,
+        "DoubleBluff": 59,
+        "FortCasey1": 10,
+        "FortCasey2": 7,
+        "PennCove": 61,
+        "WestBeach1": 31,
+        "WestBeach2": 22
+      },
+      "2sigma_lower_below_zero": {
+        "Fe": 0,
+        "Mn": 0,
+        "Cu": 0,
+        "Ni": 0,
+        "Zn": 0
+      }
+    },
+    "Deliktas": {
+      "matched": 107,
+      "MnZn": 96,
+      "nonnegative_numeric": {
+        "Fe": 107,
+        "Mn": 96,
+        "Cu": 3,
+        "Ni": 0,
+        "Zn": 107
+      },
+      "group_counts": {
+        "Del-2": 33,
+        "Del-3": 46,
+        "Del-5": 28
+      }
+    },
+    "Arapli": {
+      "lab": 293,
+      "xrf": 292,
+      "missing_id": [
+        "Ara-01-46"
+      ],
+      "counts": {
+        "Fe": {
+          "numeric": 292,
+          "exact_100": 0,
+          "above_1e6": 292
+        },
+        "Mn": {
+          "numeric": 292,
+          "exact_100": 0,
+          "above_1e6": 0
+        },
+        "Cu": {
+          "numeric": 292,
+          "exact_100": 34,
+          "above_1e6": 0
+        },
+        "Ni": {
+          "numeric": 292,
+          "exact_100": 253,
+          "above_1e6": 0
+        },
+        "Zn": {
+          "numeric": 292,
+          "exact_100": 0,
+          "above_1e6": 0
+        }
+      }
+    }
+  },
+  "checks": {
+    "whidbey_rows_same_source_row": 219,
+    "del_depth_exact": 107,
+    "del_cross_ratio": 214,
+    "geometry_candidates": 31997,
+    "exact_variance_and_cap": 136,
+    "variance_groups_ineligible_below_four_assays": 1,
+    "nnls_face_checks": 64
+  },
+  "variance_rows": 136,
+  "correlation_rows": 32,
+  "summary": [
+    {
+      "frame": "Deliktas107_Zn",
+      "aux": "EC",
+      "N": 107,
+      "budget": 53,
+      "geometry": [
+        28,
+        79,
+        14,
+        39
+      ],
+      "cap": "4438220/4394169",
+      "gate5": true,
+      "gains": {
+        "Zn": 10.994579
+      },
+      "mean_gain": 10.994579
+    },
+    {
+      "frame": "Deliktas107_Zn",
+      "aux": "MS",
+      "N": 107,
+      "budget": 53,
+      "geometry": [
+        28,
+        79,
+        14,
+        39
+      ],
+      "cap": "4438220/4394169",
+      "gate5": true,
+      "gains": {
+        "Zn": 6.629678
+      },
+      "mean_gain": 6.629678
+    },
+    {
+      "frame": "Deliktas107_Zn",
+      "aux": "pH",
+      "N": 107,
+      "budget": 53,
+      "geometry": [
+        28,
+        79,
+        14,
+        39
+      ],
+      "cap": "4438220/4394169",
+      "gate5": true,
+      "gains": {
+        "Zn": -0.640863
+      },
+      "mean_gain": -0.640863
+    },
+    {
+      "frame": "Deliktas96_MnZn",
+      "aux": "EC",
+      "N": 96,
+      "budget": 48,
+      "geometry": [
+        48,
+        48,
+        24,
+        24
+      ],
+      "cap": "95/94",
+      "gate5": true,
+      "gains": {
+        "Mn": 2.915423,
+        "Zn": 16.565801
+      },
+      "mean_gain": 9.740612
+    },
+    {
+      "frame": "Deliktas96_MnZn",
+      "aux": "MS",
+      "N": 96,
+      "budget": 48,
+      "geometry": [
+        48,
+        48,
+        24,
+        24
+      ],
+      "cap": "95/94",
+      "gate5": true,
+      "gains": {
+        "Mn": -0.22495,
+        "Zn": 3.417804
+      },
+      "mean_gain": 1.596427
+    },
+    {
+      "frame": "Deliktas96_MnZn",
+      "aux": "pH",
+      "N": 96,
+      "budget": 48,
+      "geometry": [
+        48,
+        48,
+        24,
+        24
+      ],
+      "cap": "95/94",
+      "gate5": true,
+      "gains": {
+        "Mn": -1.056285,
+        "Zn": -0.921313
+      },
+      "mean_gain": -0.988799
+    },
+    {
+      "frame": "Deliktas_MnZn_Del-2",
+      "aux": "EC",
+      "N": 30,
+      "budget": 15,
+      "geometry": [
+        14,
+        16,
+        7,
+        8
+      ],
+      "cap": "203/195",
+      "gate5": true,
+      "gains": {
+        "Mn": -2.653913,
+        "Zn": -0.538484
+      },
+      "mean_gain": -1.596198
+    },
+    {
+      "frame": "Deliktas_MnZn_Del-2",
+      "aux": "MS",
+      "N": 30,
+      "budget": 15,
+      "geometry": [
+        14,
+        16,
+        7,
+        8
+      ],
+      "cap": "203/195",
+      "gate5": true,
+      "gains": {
+        "Mn": -2.965925,
+        "Zn": 6.109038
+      },
+      "mean_gain": 1.571557
+    },
+    {
+      "frame": "Deliktas_MnZn_Del-2",
+      "aux": "pH",
+      "N": 30,
+      "budget": 15,
+      "geometry": [
+        14,
+        16,
+        7,
+        8
+      ],
+      "cap": "203/195",
+      "gate5": true,
+      "gains": {
+        "Mn": -3.259318,
+        "Zn": 4.991757
+      },
+      "mean_gain": 0.86622
+    },
+    {
+      "frame": "Deliktas_MnZn_Del-3",
+      "aux": "EC",
+      "N": 40,
+      "budget": 20,
+      "geometry": [
+        20,
+        20,
+        10,
+        10
+      ],
+      "cap": "39/38",
+      "gate5": true,
+      "gains": {
+        "Mn": 6.130631,
+        "Zn": 17.362078
+      },
+      "mean_gain": 11.746355
+    },
+    {
+      "frame": "Deliktas_MnZn_Del-3",
+      "aux": "MS",
+      "N": 40,
+      "budget": 20,
+      "geometry": [
+        20,
+        20,
+        10,
+        10
+      ],
+      "cap": "39/38",
+      "gate5": true,
+      "gains": {
+        "Mn": 17.589214,
+        "Zn": 16.266904
+      },
+      "mean_gain": 16.928059
+    },
+    {
+      "frame": "Deliktas_MnZn_Del-3",
+      "aux": "pH",
+      "N": 40,
+      "budget": 20,
+      "geometry": [
+        20,
+        20,
+        10,
+        10
+      ],
+      "cap": "39/38",
+      "gate5": true,
+      "gains": {
+        "Mn": 10.095173,
+        "Zn": -1.425562
+      },
+      "mean_gain": 4.334805
+    },
+    {
+      "frame": "Deliktas_MnZn_Del-5",
+      "aux": "EC",
+      "N": 26,
+      "budget": 13,
+      "geometry": [
+        12,
+        14,
+        6,
+        7
+      ],
+      "cap": "150/143",
+      "gate5": true,
+      "gains": {
+        "Mn": 14.405191,
+        "Zn": -3.839782
+      },
+      "mean_gain": 5.282705
+    },
+    {
+      "frame": "Deliktas_MnZn_Del-5",
+      "aux": "MS",
+      "N": 26,
+      "budget": 13,
+      "geometry": [
+        12,
+        14,
+        6,
+        7
+      ],
+      "cap": "150/143",
+      "gate5": true,
+      "gains": {
+        "Mn": -0.756632,
+        "Zn": -2.5977
+      },
+      "mean_gain": -1.677166
+    },
+    {
+      "frame": "Deliktas_MnZn_Del-5",
+      "aux": "pH",
+      "N": 26,
+      "budget": 13,
+      "geometry": [
+        12,
+        14,
+        6,
+        7
+      ],
+      "cap": "150/143",
+      "gate5": true,
+      "gains": {
+        "Mn": 10.649051,
+        "Zn": -3.218563
+      },
+      "mean_gain": 3.715244
+    },
+    {
+      "frame": "Deliktas_Zn_Del-2",
+      "aux": "EC",
+      "N": 33,
+      "budget": 16,
+      "geometry": [
+        10,
+        23,
+        5,
+        11
+      ],
+      "cap": "23552/22627",
+      "gate5": true,
+      "gains": {
+        "Zn": 22.407932
+      },
+      "mean_gain": 22.407932
+    },
+    {
+      "frame": "Deliktas_Zn_Del-2",
+      "aux": "MS",
+      "N": 33,
+      "budget": 16,
+      "geometry": [
+        10,
+        23,
+        5,
+        11
+      ],
+      "cap": "23552/22627",
+      "gate5": true,
+      "gains": {
+        "Zn": 11.718495
+      },
+      "mean_gain": 11.718495
+    },
+    {
+      "frame": "Deliktas_Zn_Del-2",
+      "aux": "pH",
+      "N": 33,
+      "budget": 16,
+      "geometry": [
+        10,
+        23,
+        5,
+        11
+      ],
+      "cap": "23552/22627",
+      "gate5": true,
+      "gains": {
+        "Zn": -2.990602
+      },
+      "mean_gain": -2.990602
+    },
+    {
+      "frame": "Deliktas_Zn_Del-3",
+      "aux": "EC",
+      "N": 46,
+      "budget": 23,
+      "geometry": [
+        22,
+        24,
+        11,
+        12
+      ],
+      "cap": "165/161",
+      "gate5": true,
+      "gains": {
+        "Zn": 13.530269
+      },
+      "mean_gain": 13.530269
+    },
+    {
+      "frame": "Deliktas_Zn_Del-3",
+      "aux": "MS",
+      "N": 46,
+      "budget": 23,
+      "geometry": [
+        22,
+        24,
+        11,
+        12
+      ],
+      "cap": "165/161",
+      "gate5": true,
+      "gains": {
+        "Zn": 7.527044
+      },
+      "mean_gain": 7.527044
+    },
+    {
+      "frame": "Deliktas_Zn_Del-3",
+      "aux": "pH",
+      "N": 46,
+      "budget": 23,
+      "geometry": [
+        22,
+        24,
+        11,
+        12
+      ],
+      "cap": "165/161",
+      "gate5": true,
+      "gains": {
+        "Zn": -1.826499
+      },
+      "mean_gain": -1.826499
+    },
+    {
+      "frame": "Deliktas_Zn_Del-5",
+      "aux": "EC",
+      "N": 28,
+      "budget": 14,
+      "geometry": [
+        14,
+        14,
+        7,
+        7
+      ],
+      "cap": "27/26",
+      "gate5": true,
+      "gains": {
+        "Zn": -3.237636
+      },
+      "mean_gain": -3.237636
+    },
+    {
+      "frame": "Deliktas_Zn_Del-5",
+      "aux": "MS",
+      "N": 28,
+      "budget": 14,
+      "geometry": [
+        14,
+        14,
+        7,
+        7
+      ],
+      "cap": "27/26",
+      "gate5": true,
+      "gains": {
+        "Zn": -2.511396
+      },
+      "mean_gain": -2.511396
+    },
+    {
+      "frame": "Deliktas_Zn_Del-5",
+      "aux": "pH",
+      "N": 28,
+      "budget": 14,
+      "geometry": [
+        14,
+        14,
+        7,
+        7
+      ],
+      "cap": "27/26",
+      "gate5": true,
+      "gains": {
+        "Zn": 1.50161
+      },
+      "mean_gain": 1.50161
+    },
+    {
+      "frame": "Whidbey217_strict",
+      "aux": "MS",
+      "N": 217,
+      "budget": 108,
+      "geometry": [
+        56,
+        161,
+        28,
+        80
+      ],
+      "cap": "1358127/1351600",
+      "gate5": true,
+      "gains": {
+        "Mn": 1.563002,
+        "Cu": 2.648431,
+        "Ni": 2.145612,
+        "Zn": 2.251486
+      },
+      "mean_gain": 2.152133
+    },
+    {
+      "frame": "Whidbey219",
+      "aux": "MS",
+      "N": 219,
+      "budget": 109,
+      "geometry": [
+        56,
+        163,
+        28,
+        81
+      ],
+      "cap": "79400723/79027245",
+      "gate5": true,
+      "gains": {
+        "Mn": 1.454496,
+        "Cu": 2.633333,
+        "Ni": 2.244225,
+        "Zn": 2.344078
+      },
+      "mean_gain": 2.169033
+    },
+    {
+      "frame": "Whidbey_Cliffside",
+      "aux": "MS",
+      "N": 29,
+      "budget": 14,
+      "geometry": [
+        8,
+        21,
+        4,
+        10
+      ],
+      "cap": "3773/3625",
+      "gate5": true,
+      "gains": {
+        "Mn": -3.392271,
+        "Cu": 2.13551,
+        "Ni": 3.171244,
+        "Zn": 14.263177
+      },
+      "mean_gain": 4.044415
+    },
+    {
+      "frame": "Whidbey_DoubleBluff",
+      "aux": "MS",
+      "N": 59,
+      "budget": 29,
+      "geometry": [
+        16,
+        43,
+        8,
+        21
+      ],
+      "cap": "397793/390285",
+      "gate5": true,
+      "gains": {
+        "Mn": 3.706047,
+        "Cu": 18.626722,
+        "Ni": -0.837231,
+        "Zn": 12.105397
+      },
+      "mean_gain": 8.400234
+    },
+    {
+      "frame": "Whidbey_FortCasey1",
+      "aux": "MS",
+      "N": 10,
+      "budget": 5,
+      "geometry": [
+        4,
+        6,
+        2,
+        3
+      ],
+      "cap": "6/5",
+      "gate5": false,
+      "gains": {
+        "Mn": -16.20653,
+        "Cu": -18.261881,
+        "Ni": -16.527116,
+        "Zn": -17.398102
+      },
+      "mean_gain": -17.098407
+    },
+    {
+      "frame": "Whidbey_PennCove",
+      "aux": "MS",
+      "N": 61,
+      "budget": 30,
+      "geometry": [
+        16,
+        45,
+        8,
+        22
+      ],
+      "cap": "232875/228811",
+      "gate5": true,
+      "gains": {
+        "Mn": 21.264137,
+        "Cu": 20.14172,
+        "Ni": 5.943356,
+        "Zn": 31.242491
+      },
+      "mean_gain": 19.647926
+    },
+    {
+      "frame": "Whidbey_WestBeach1",
+      "aux": "MS",
+      "N": 31,
+      "budget": 15,
+      "geometry": [
+        8,
+        23,
+        4,
+        11
+      ],
+      "cap": "225/217",
+      "gate5": true,
+      "gains": {
+        "Mn": 0.491005,
+        "Cu": 10.324762,
+        "Ni": -2.296713,
+        "Zn": 7.690568
+      },
+      "mean_gain": 4.052406
+    },
+    {
+      "frame": "Whidbey_WestBeach2",
+      "aux": "MS",
+      "N": 22,
+      "budget": 11,
+      "geometry": [
+        10,
+        12,
+        5,
+        6
+      ],
+      "cap": "35/33",
+      "gate5": false,
+      "gains": {
+        "Mn": 1.27424,
+        "Cu": 15.212877,
+        "Ni": 2.016534,
+        "Zn": 2.409926
+      },
+      "mean_gain": 5.228394
+    }
+  ]
+}

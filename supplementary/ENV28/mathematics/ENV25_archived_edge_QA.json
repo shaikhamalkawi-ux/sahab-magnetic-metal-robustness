@@ -1,0 +1,24 @@
+{
+  "result2": {
+    "geometries": 935,
+    "vectors": 2805,
+    "sharp_witnesses": 935,
+    "failures": [],
+    "Sahab": {
+      "Gamma_exact": "47/46",
+      "constructed_ratio": "47/46",
+      "attains": true
+    },
+    "TurkeyCreek": {
+      "Gamma_exact": "35/33",
+      "constructed_ratio": "35/33",
+      "attains": true
+    }
+  },
+  "result3": {
+    "permutation_pairs": 3116,
+    "crossing_sets": 137520,
+    "sharp_endpoint_pairs": 3116,
+    "failures": []
+  }
+}

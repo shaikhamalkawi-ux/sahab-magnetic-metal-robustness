@@ -1,0 +1,7 @@
+{
+  "independent_alpha_cut_checks": 288,
+  "nested_checks": 240,
+  "independent_necessity_bracket_checks": 48,
+  "verified_counterwitness_boundaries": 32,
+  "scope": "Independent algebraic/parser implementation, not human/metrological validation."
+}

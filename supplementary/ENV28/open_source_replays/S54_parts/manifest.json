@@ -1,0 +1,61 @@
+{
+  "archive": "Sahab_ENV17_S54_PublicSource_Replay_STAGED.zip",
+  "size": 12483805,
+  "sha256": "efb99e5cf35df20d02092c5b736ffe4551f4177f1bfbf379f6c4ec6aff3ad58c",
+  "parts": [
+    {
+      "name": "S54_replay.zip.part01",
+      "size": 1500000,
+      "sha256": "bf825a32def397f9522b4b5d603a92397748993f405bb6b7726050708f460f6a",
+      "git_blob_sha1": "1e5ddb3863096282330bd5658639ddfdca3670ad"
+    },
+    {
+      "name": "S54_replay.zip.part02",
+      "size": 1500000,
+      "sha256": "a6a6d9deaa51e1a7cf62fd23d188176689e83836cf24e3274ef9b6e0cdfecddd",
+      "git_blob_sha1": "4cf5d3eabe86ab342ea49929a717e41d26dac5fc"
+    },
+    {
+      "name": "S54_replay.zip.part03",
+      "size": 1500000,
+      "sha256": "dec95bfb0117c904c1a7de7a1d5152dc2932402ecc73b6febab3bc5ac999da2e",
+      "git_blob_sha1": "157b426bc5207a3adb393759113b54b44c37157f"
+    },
+    {
+      "name": "S54_replay.zip.part04",
+      "size": 1500000,
+      "sha256": "7b2405b162ef9413d2b5e8e78ae232c7ed17ffe0e62e466cd58e605c5ce57573",
+      "git_blob_sha1": "dbc07083fcceb22f6b50781e2badc2cb048a4cff"
+    },
+    {
+      "name": "S54_replay.zip.part05",
+      "size": 1500000,
+      "sha256": "b6d09e7875711cb7eced88b2b352d291e760f9ab8f7d5d646bb219dd6eed2335",
+      "git_blob_sha1": "c870520961f6194ef5c60209c08f2ba3bb84dea4"
+    },
+    {
+      "name": "S54_replay.zip.part06",
+      "size": 1500000,
+      "sha256": "35fbab28674a185d4fecc570e78777042dc1b8888207c383a0d85412e80d68ed",
+      "git_blob_sha1": "9e23b74ac7cb1dd47c6959bb8470a3199688f8a3"
+    },
+    {
+      "name": "S54_replay.zip.part07",
+      "size": 1500000,
+      "sha256": "3cc1cc722b3d48af45cc8c7adc49f73f70f3a5ee6f43117364b784f1bc68bcf6",
+      "git_blob_sha1": "a3470da0e5cb46385c76e2eab53aca52f12928ce"
+    },
+    {
+      "name": "S54_replay.zip.part08",
+      "size": 1500000,
+      "sha256": "ddf6c0c563b3e0b29e60efff0f1f78080e9c4548b41375101deeedcc7e8770d7",
+      "git_blob_sha1": "21138c028fbfecf5c295310a2ede6098bca5cbfc"
+    },
+    {
+      "name": "S54_replay.zip.part09",
+      "size": 483805,
+      "sha256": "f7506a8b9f1bbcffa3933a05dbf02c6b9455fc7154e1c3ba7a34b104bf495541",
+      "git_blob_sha1": "a85ad2d06d014d28093fcdcb638008c2151ab790"
+    }
+  ]
+}

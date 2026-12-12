@@ -1,0 +1,13 @@
+{
+  "qa": {
+    "raw_point_field_matches": 1971,
+    "feasible_geometry": 23316,
+    "positive_global_denominator": 112,
+    "target_bound_checks": 81760,
+    "parent_nominal_parity": 32
+  },
+  "design_rows": 20480,
+  "summary_rows": 120,
+  "stratum_certificates": 24080,
+  "eligible_geometries": 1022
+}

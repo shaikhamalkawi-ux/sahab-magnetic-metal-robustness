@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "counts": {
+    "positive_denominators": 448,
+    "geometry_policy_checks": 2128,
+    "exact_endpoint_bounds": 8512,
+    "objective_bounds": 12768,
+    "stratum_recomputed": 4992,
+    "training_scores": 6048,
+    "training_selections": 336,
+    "heldout_rows": 672,
+    "summary_rows": 96
+  }
+}

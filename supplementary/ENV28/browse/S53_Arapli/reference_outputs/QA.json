@@ -1,0 +1,89 @@
+{
+  "inputs_sha256": {
+    "Ara_XRF.tab.tsv": "7070b28a3e10bf6d4ddb9dbcdae5375fcb5b9dc120d36f67a4983eb0348582bb",
+    "Ara_sediment_analyses.tab.tsv": "96e2a959951801acd7c06ba4c1608cac02b69af5af19ebef38e96b661dea3075",
+    "Starke_et-al_2025_Ara.zip": "adc243172243075273a61a46af743dcb6a0659da91985df544c278b6163f43d4"
+  },
+  "chemistry_rows": 292,
+  "physical_rows": 293,
+  "joint_keys": 292,
+  "missing_chemistry_keys": [
+    "Ara-01-46"
+  ],
+  "cores": {
+    "Ara-01": 51,
+    "Ara-02": 39,
+    "Ara-03": 52,
+    "Ara-04": 60,
+    "Ara-34": 35,
+    "Ara-05": 35,
+    "Ara-06": 21
+  },
+  "numeric_chemistry_cells_exact_match": 21024,
+  "chemistry_units_and_measurement_type_match": 292,
+  "concentration_sum_including_balance_min_max": [
+    99986227,
+    99986971
+  ],
+  "metal_counts": {
+    "Fe": {
+      "stored_min": 1946989.0,
+      "stored_max": 8479016.0,
+      "stored_exact_100": 0,
+      "stored_negative": 0,
+      "stored_below_4err": 0,
+      "hypothesis_div100_below_4err": 0,
+      "hypothesis_div100_and_err_div100_below_4err": 0
+    },
+    "Mn": {
+      "stored_min": 6458.0,
+      "stored_max": 353049.0,
+      "stored_exact_100": 0,
+      "stored_negative": 0,
+      "stored_below_4err": 0,
+      "hypothesis_div100_below_4err": 18,
+      "hypothesis_div100_and_err_div100_below_4err": 0
+    },
+    "Cu": {
+      "stored_min": 100.0,
+      "stored_max": 146569.0,
+      "stored_exact_100": 34,
+      "stored_negative": 0,
+      "stored_below_4err": 0,
+      "hypothesis_div100_below_4err": 291,
+      "hypothesis_div100_and_err_div100_below_4err": 0
+    },
+    "Ni": {
+      "stored_min": 100.0,
+      "stored_max": 244369.0,
+      "stored_exact_100": 253,
+      "stored_negative": 0,
+      "stored_below_4err": 253,
+      "hypothesis_div100_below_4err": 291,
+      "hypothesis_div100_and_err_div100_below_4err": 253
+    },
+    "Zn": {
+      "stored_min": 669.0,
+      "stored_max": 23044.0,
+      "stored_exact_100": 0,
+      "stored_negative": 0,
+      "stored_below_4err": 0,
+      "hypothesis_div100_below_4err": 46,
+      "hypothesis_div100_and_err_div100_below_4err": 0
+    }
+  },
+  "physical_comparisons": {
+    "upper boundary [cm]_match": 293,
+    "lower boundary [cm]_match": 293,
+    "depth_match": 293,
+    "EC mean_match": 293,
+    "pH mean_match": 293,
+    "XLF *10^-8 (m3/kg)_match": 293
+  },
+  "physical_unmatched_values": [],
+  "magnetic_tsv_over_xlsx_numeric_ratio_range": [
+    99.99999995880795,
+    100.0000000471145
+  ],
+  "scope": "No source-authorized conversion or new performance calculation. Numeric MS ratio about 100; unit labels XLSX 10^-8 versus TSV 10^-6 imply a factor 10,000 in physical quantity if both interpreted literally. Original depth header cm, TSV header m; same numbers, so factor 100 in literal depth interpretation. Neither assumed corrected. The source paper describes fourfold error detection and excludes elements with over 10 percent below detection. Under concentration-only /100, Zn count 46/292 is inconsistent with the retained Zn panel. Source-holder clarification required."
+}

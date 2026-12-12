@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "counts": {
+    "stratum_certificates": 48160,
+    "geometry_exact": 1022,
+    "endpoint_witness_upper_checks": 81760,
+    "objective_checks": 61440,
+    "decision_summary_checks": 120,
+    "pairwise_identity_fixtures": 20
+  }
+}

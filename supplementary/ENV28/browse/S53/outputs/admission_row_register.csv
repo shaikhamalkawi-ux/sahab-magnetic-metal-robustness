@@ -1,0 +1,685 @@
+dataset,id,status,detail
+Whidbey,Cliffside|CS S1U6 90cm from U6,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 283
+Whidbey,Cliffside|CS S1U6 20cm from bottom U6,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 285
+Whidbey,Cliffside|CS S1U6 70cm from bottom U6,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 287
+Whidbey,Cliffside|RP S1U4 90cm,MISSING_READING_NUMBER_STRICT_EXCLUDE,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 
+Whidbey,Cliffside|RP S1U4 80cm,MISSING_READING_NUMBER_STRICT_EXCLUDE,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 
+Whidbey,Cliffside|CS S1U4 110cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 282
+Whidbey,Cliffside|CS S1U4 80cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 279
+Whidbey,Cliffside|CS S1U4 30cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 270
+Whidbey,Cliffside|CS S1U4 0cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 263
+Whidbey,Cliffside|CS S1U3 60cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 276
+Whidbey,Cliffside|CS S1U3 50cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 274
+Whidbey,Cliffside|CS S1U3 40cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 272
+Whidbey,Cliffside|CS S1U3 30cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 269
+Whidbey,Cliffside|CS S1U3 20cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 267
+Whidbey,Cliffside|CS S1U3 10cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 265
+Whidbey,Cliffside|CS S1U2-3T 0cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 262
+Whidbey,Cliffside|CS S1U2 fines,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 286
+Whidbey,Cliffside|CS S1U2 gravel,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 284
+Whidbey,Cliffside|CS S1U1 100cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 281
+Whidbey,Cliffside|CS S1U1 90cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 280
+Whidbey,Cliffside|CS S1U1 80cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 278
+Whidbey,Cliffside|CS S1U1 70cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 277
+Whidbey,Cliffside|CS S1U1 60cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 275
+Whidbey,Cliffside|CS S1U1 50cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 273
+Whidbey,Cliffside|CS S1U1 40cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 271
+Whidbey,Cliffside|CS S1U1 30cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 268
+Whidbey,Cliffside|CS S1U1 20cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 266
+Whidbey,Cliffside|CS S1U1 10cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 264
+Whidbey,Cliffside|CS S1U1 0cm,POINT_ROW,datasets/Whidbey_Island_XRF_Cliffside.tab; reading 261
+Whidbey,DoubleBluff|DB6 300cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 75
+Whidbey,DoubleBluff|DB6 290cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 74
+Whidbey,DoubleBluff|DB6 280cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 73
+Whidbey,DoubleBluff|DB6 270cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 72
+Whidbey,DoubleBluff|DB6 260cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 105
+Whidbey,DoubleBluff|DB6 250cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 71
+Whidbey,DoubleBluff|DB6 240cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 70
+Whidbey,DoubleBluff|DB6 230cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 69
+Whidbey,DoubleBluff|DB6 220cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 68
+Whidbey,DoubleBluff|DB6 210cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 67
+Whidbey,DoubleBluff|DB6 200cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 66
+Whidbey,DoubleBluff|DB6 190cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 65
+Whidbey,DoubleBluff|DB6 180cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 64
+Whidbey,DoubleBluff|DB6 170cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 63
+Whidbey,DoubleBluff|DB6 160cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 62
+Whidbey,DoubleBluff|DB6 150cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 61
+Whidbey,DoubleBluff|DB6 140cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 60
+Whidbey,DoubleBluff|DB6 130cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 59
+Whidbey,DoubleBluff|DB6 120cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 57
+Whidbey,DoubleBluff|DB6 110cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 56
+Whidbey,DoubleBluff|DB6 100cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 55
+Whidbey,DoubleBluff|DB6 90cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 54
+Whidbey,DoubleBluff|DB6 80cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 53
+Whidbey,DoubleBluff|DB6 70cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 52
+Whidbey,DoubleBluff|DB6 60cm U7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 51
+Whidbey,DoubleBluff|DB6 50cm U3-7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 50
+Whidbey,DoubleBluff|DB6 40cm U3-7,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 49
+Whidbey,DoubleBluff|DB6 30cm U3,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 48
+Whidbey,DoubleBluff|DB6 20cm U3,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 47
+Whidbey,DoubleBluff|DB6 10cm U3,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 46
+Whidbey,DoubleBluff|DB6 0cm U3,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 104
+Whidbey,DoubleBluff|DB3 60cm U3,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 40
+Whidbey,DoubleBluff|DB3 50cm U3,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 39
+Whidbey,DoubleBluff|DB3 40cm U3,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 38
+Whidbey,DoubleBluff|DB3 30cm U3,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 37
+Whidbey,DoubleBluff|DB3 20cm U3,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 36
+Whidbey,DoubleBluff|DB3 10cm U3,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 35
+Whidbey,DoubleBluff|DB3 0cm U3,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 34
+Whidbey,DoubleBluff|DB2 200U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 32
+Whidbey,DoubleBluff|DB2 190U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 31
+Whidbey,DoubleBluff|DB2 180U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 30
+Whidbey,DoubleBluff|DB2 170U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 29
+Whidbey,DoubleBluff|DB2 160U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 28
+Whidbey,DoubleBluff|DB2 150U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 27
+Whidbey,DoubleBluff|DB2 140U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 26
+Whidbey,DoubleBluff|DB2 130U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 24
+Whidbey,DoubleBluff|DB2 120U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 23
+Whidbey,DoubleBluff|DB2 110U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 22
+Whidbey,DoubleBluff|DB2 100U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 21
+Whidbey,DoubleBluff|DB2 90U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 20
+Whidbey,DoubleBluff|DB2 80U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 19
+Whidbey,DoubleBluff|DB2 70U2,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 18
+Whidbey,DoubleBluff|DB2 60U1,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 17
+Whidbey,DoubleBluff|DB2 50U1,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 16
+Whidbey,DoubleBluff|DB2 40U1,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 15
+Whidbey,DoubleBluff|DB2 30U1,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 13
+Whidbey,DoubleBluff|DB2 20U1,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 11
+Whidbey,DoubleBluff|DB2 10U1,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 10
+Whidbey,DoubleBluff|DB2 0U1,POINT_ROW,datasets/Whidbey_Island_XRF_DoubleBluff.tab; reading 9
+Whidbey,FortCasey1|FC1 7cm U1,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey1.tab; reading 123
+Whidbey,FortCasey1|FC1 50cm U1,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey1.tab; reading 124
+Whidbey,FortCasey1|FC1 55cm U1,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey1.tab; reading 122
+Whidbey,FortCasey1|FC1 60cm U1,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey1.tab; reading 121
+Whidbey,FortCasey1|FC1 80cm U1,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey1.tab; reading 120
+Whidbey,FortCasey1|FC1 85cm U2,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey1.tab; reading 119
+Whidbey,FortCasey1|FC1 115cm U2,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey1.tab; reading 118
+Whidbey,FortCasey1|FC1 150cm U2,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey1.tab; reading 117
+Whidbey,FortCasey1|FC1 160cm U2,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey1.tab; reading 116
+Whidbey,FortCasey1|FC1 140cm U3,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey1.tab; reading 115
+Whidbey,FortCasey2|FC2 3cm U1 sample 1,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey2.tab; reading 113
+Whidbey,FortCasey2|FC2 3cm U1 sample 3,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey2.tab; reading 114
+Whidbey,FortCasey2|FC2 9cm U1,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey2.tab; reading 111
+Whidbey,FortCasey2|FC2 130cm U3,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey2.tab; reading 108
+Whidbey,FortCasey2|FC2 143cm U4,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey2.tab; reading 109
+Whidbey,FortCasey2|FC2 145cm U6,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey2.tab; reading 112
+Whidbey,FortCasey2|FC2 82cm U6,POINT_ROW,datasets/Whidbey_Island_XRF_FortCasey2.tab; reading 110
+Whidbey,PennCove|PC S4U5 200cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 389
+Whidbey,PennCove|PC S4U5 190cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 388
+Whidbey,PennCove|PC S4U4 180cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 387
+Whidbey,PennCove|PC S4U4 170cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 386
+Whidbey,PennCove|PC S4U4 160cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 385
+Whidbey,PennCove|PC S4U4 150cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 384
+Whidbey,PennCove|PC S4U4 140cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 383
+Whidbey,PennCove|PC S4U4 130cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 382
+Whidbey,PennCove|PC S4U4 120cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 381
+Whidbey,PennCove|PC S4U4 110cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 380
+Whidbey,PennCove|PC S4U4 100cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 379
+Whidbey,PennCove|PC S4U4 90cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 378
+Whidbey,PennCove|PC S4U4 80cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 377
+Whidbey,PennCove|PC S4U4 70cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 376
+Whidbey,PennCove|PC S4U4 60cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 375
+Whidbey,PennCove|PC S4U4 50cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 374
+Whidbey,PennCove|PC S4U4 40cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 373
+Whidbey,PennCove|PC S4U4 30cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 372
+Whidbey,PennCove|PC S4U4 20cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 371
+Whidbey,PennCove|PC S4U4 10cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 370
+Whidbey,PennCove|PC S4U4 0cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 369
+Whidbey,PennCove|PC S3U4 250cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 356
+Whidbey,PennCove|PC S3U4 240cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 355
+Whidbey,PennCove|PC S3U4 230cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 354
+Whidbey,PennCove|PC S3U4 220cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 353
+Whidbey,PennCove|PC S3U4 210cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 352
+Whidbey,PennCove|PC S3U4 200cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 351
+Whidbey,PennCove|PC S3U4 190cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 350
+Whidbey,PennCove|PC S3U3-4 180cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 349
+Whidbey,PennCove|PC S3U3-4 170cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 348
+Whidbey,PennCove|PC S3U3-4 160cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 347
+Whidbey,PennCove|PC S3U3-4 150cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 346
+Whidbey,PennCove|PC S3U3-4 140cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 345
+Whidbey,PennCove|PC S3U3-4 130cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 344
+Whidbey,PennCove|PC S2U3 120cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 343
+Whidbey,PennCove|PC S2U3 110cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 342
+Whidbey,PennCove|PC S2U3 100cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 341
+Whidbey,PennCove|PC S2U3 90cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 340
+Whidbey,PennCove|PC S2U3 80cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 336
+Whidbey,PennCove|PC S2U3 70cm dia,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 335
+Whidbey,PennCove|PC S2U2 60cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 334
+Whidbey,PennCove|PC S2U2 50cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 333
+Whidbey,PennCove|PC S2U2 40cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 332
+Whidbey,PennCove|PC S2U2 30cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 330
+Whidbey,PennCove|PC S2U2 20cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 329
+Whidbey,PennCove|PC S2U2 10cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 328
+Whidbey,PennCove|PC S2U2 0cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 327
+Whidbey,PennCove|PC S1U2 180cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 317
+Whidbey,PennCove|PC S1U2 170cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 316
+Whidbey,PennCove|PC S1U2 160cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 314
+Whidbey,PennCove|PC S1U2 150cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 312
+Whidbey,PennCove|PC S1U1 140cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 311
+Whidbey,PennCove|PC S1U1 130cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 310
+Whidbey,PennCove|PC S1U1 120cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 309
+Whidbey,PennCove|PC S1U1 110cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 308
+Whidbey,PennCove|PC S1U1 100cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 307
+Whidbey,PennCove|PC S1U1 90cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 306
+Whidbey,PennCove|PC S1U1 80cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 305
+Whidbey,PennCove|PC S1U1 70cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 304
+Whidbey,PennCove|PC S1U1 60cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 303
+Whidbey,PennCove|PC S1U1 50cm,POINT_ROW,datasets/Whidbey_Island_XRF_PennCove.tab; reading 302
+Whidbey,WestBeach1|WB S1U5-6 270cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 257
+Whidbey,WestBeach1|WB S1U5-6 260cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 256
+Whidbey,WestBeach1|WB S1U5-6 250cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 255
+Whidbey,WestBeach1|WB S1U5-6 240cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 254
+Whidbey,WestBeach1|WB S1U5 230cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 253
+Whidbey,WestBeach1|WB S1U4 220cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 252
+Whidbey,WestBeach1|WB S1U4 210cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 251
+Whidbey,WestBeach1|WB S1U4 200cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 250
+Whidbey,WestBeach1|WB S1U4 190cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 249
+Whidbey,WestBeach1|WB S1U3 180cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 248
+Whidbey,WestBeach1|WB S1U3 170cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 247
+Whidbey,WestBeach1|WB S1U2 160cm turbate,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 246
+Whidbey,WestBeach1|WB S1U2 160cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 245
+Whidbey,WestBeach1|WB S1U2 150cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 244
+Whidbey,WestBeach1|WB S1U2 140cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 243
+Whidbey,WestBeach1|WB S1U2 130cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 242
+Whidbey,WestBeach1|WB S1U2 120cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 241
+Whidbey,WestBeach1|WB S1U2 110cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 240
+Whidbey,WestBeach1|WB S1U2 100cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 235
+Whidbey,WestBeach1|WB S1U2 90cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 234
+Whidbey,WestBeach1|WB S1U2 82cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 233
+Whidbey,WestBeach1|WB S1U2 80cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 232
+Whidbey,WestBeach1|WB S1U1 70cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 231
+Whidbey,WestBeach1|WB S1U2 60cm faulted silt,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 230
+Whidbey,WestBeach1|WB S1U1 60cm diamict,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 229
+Whidbey,WestBeach1|WB S1U1 50cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 228
+Whidbey,WestBeach1|WB S1U1 40cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 227
+Whidbey,WestBeach1|WB S1U1 30cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 226
+Whidbey,WestBeach1|WB S1U1 20cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 225
+Whidbey,WestBeach1|WB S1U1 10cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 224
+Whidbey,WestBeach1|WB S1U1 0cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach1.tab; reading 223
+Whidbey,WestBeach2|WB2 25cm U0,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 85
+Whidbey,WestBeach2|WB2 55cm U0,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 81
+Whidbey,WestBeach2|WB2 64cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 82
+Whidbey,WestBeach2|WB2 88cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 80
+Whidbey,WestBeach2|WB2 146cm U1,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 95
+Whidbey,WestBeach2|WB2 152cm U1,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 93
+Whidbey,WestBeach2|WB2 5cm from U2,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 90
+Whidbey,WestBeach2|WB2 3cm from U2,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 96
+Whidbey,WestBeach2|WB2 46cm U2,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 83
+Whidbey,WestBeach2|WB2 23cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 86
+Whidbey,WestBeach2|WB2 42cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 84
+Whidbey,WestBeach2|WB2 70cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 79
+Whidbey,WestBeach2|WB 121cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 99
+Whidbey,WestBeach2|WB2 140cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 98
+Whidbey,WestBeach2|WB2 149cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 89
+Whidbey,WestBeach2|WB2 190cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 87
+Whidbey,WestBeach2|WB2 192cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 101
+Whidbey,WestBeach2|WB2 210cm,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 100
+Whidbey,WestBeach2|WB2 53cm from top,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 94
+Whidbey,WestBeach2|WB2 50cm from top,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 91
+Whidbey,WestBeach2|WB2 34cm from top,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 88
+Whidbey,WestBeach2|WB2 9cm from top,POINT_ROW,datasets/Whidbey_Island_XRF_WestBeach2.tab; reading 97
+Deliktas,Del-2_1,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_2,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_3,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_4,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_5,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_6,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_7,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_8,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_9,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_10,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_11,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_12,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_13,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_14,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_15,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_16,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_17,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_18,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_19,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_20,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_21,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_22,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_23,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_24,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_25,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_26,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_27,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_28,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_29,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_30,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_31,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_32,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-2_33,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_(28),CHEMISTRY_ONLY_UNMATCHED,No exact lab ID; no forced join
+Deliktas,Del-3_1,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_2,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_3,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_4,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_5,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_6,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_7,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_8,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_9,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_10,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_11,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_12,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_13,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_14,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_15,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_16,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_17,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_18,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_19,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_20,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_21,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_22,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_23,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_24,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_25,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_26,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_27,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_28,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_29,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_30,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_31,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_32,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_33,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_34,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_35,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_36,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_37,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_38,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_39,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_40,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_41,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_42,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_43,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_44,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_45,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-3_46,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-4_1,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_2,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_3,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_4,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_5,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_6,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_7,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_8,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_9,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_10,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_11,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_12,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_13,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_14,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_15,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_16,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_17,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_18,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_19,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_20,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_21,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_22,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_23,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_24,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_25,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_26,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_27,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_28,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_29,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_30,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_31,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_32,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_33,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_34,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_35,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_36,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_37,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_38,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-4_39,NO_XRF_FILE,Del-4_simplified.csv
+Deliktas,Del-5_1,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_2,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_3,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_4,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_5,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_6,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_7,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_8,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_9,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_10,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_11,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_12,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_13,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_14,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_15,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_16,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_17,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_18,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_19,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_20,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_21,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_22,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_23,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_24,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_25,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_26,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_27,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-5_28,MATCHED_POINT_ROW,"Exact core/sample ID, depth and two independent element ratios checked"
+Deliktas,Del-6_1,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_2,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_3,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_4,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_5,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_6,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_7,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_8,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_9,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_10,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_11,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_12,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_13,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_14,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_15,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_16,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_17,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_18,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_19,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_20,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_21,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_22,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_23,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_24,NO_XRF_FILE,Del-6_simplified.csv
+Deliktas,Del-6_25,NO_XRF_FILE,Del-6_simplified.csv
+Arapli,Ara-01-01,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-02,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-03,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-04,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-05,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-06,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-07,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-08,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-09,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-10,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-11,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-12,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-13,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-14,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-15,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-16,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-17,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-18,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-19,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-20,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-21,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-22,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-23,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-24,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-25,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-26,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-27,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-28,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-29,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-30,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-31,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-32,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-33,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-34,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-35,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-36,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-37,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-38,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-39,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-40,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-41,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-42,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-43,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-44,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-45,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-46,NO_EXACT_XRF_ID,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-47,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-48,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-49,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-50,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-01-51,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-01,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-02,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-03,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-04,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-05,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-06,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-07,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-08,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-09,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-10,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-11,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-12,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-13,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-14,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-15,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-16,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-17,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-18,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-19,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-20,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-21,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-22,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-23,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-24,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-25,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-26,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-27,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-28,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-29,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-30,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-31,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-32,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-33,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-34,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-35,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-36,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-37,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-38,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-02-39,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-01,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-02,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-03,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-04,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-05,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-06,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-07,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-08,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-09,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-10,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-11,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-12,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-13,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-14,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-15,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-16,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-17,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-18,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-19,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-20,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-21,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-22,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-23,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-24,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-25,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-26,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-27,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-28,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-29,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-30,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-31,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-32,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-33,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-34,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-35,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-36,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-37,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-38,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-39,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-40,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-41,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-42,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-43,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-44,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-45,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-46,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-47,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-48,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-49,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-50,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-51,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-03-52,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-01,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-02,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-03,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-04,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-05,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-06,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-07,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-08,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-09,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-10,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-11,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-12,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-13,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-14,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-15,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-16,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-17,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-18,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-19,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-20,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-21,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-22,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-23,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-24,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-25,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-26,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-27,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-28,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-29,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-30,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-31,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-32,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-33,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-34,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-35,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-36,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-37,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-38,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-39,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-40,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-41,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-42,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-43,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-44,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-45,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-46,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-47,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-48,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-49,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-50,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-51,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-52,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-53,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-54,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-55,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-56,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-57,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-58,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-59,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-04-60,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-01,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-02,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-03,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-04,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-05,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-06,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-07,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-08,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-09,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-10,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-11,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-12,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-13,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-14,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-15,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-16,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-17,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-18,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-19,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-20,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-21,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-22,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-23,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-24,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-25,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-26,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-27,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-28,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-29,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-30,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-31,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-32,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-33,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-34,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-05-35,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-01,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-02,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-03,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-04,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-05,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-06,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-07,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-08,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-09,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-10,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-11,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-12,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-13,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-14,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-15,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-16,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-17,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-18,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-19,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-20,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-06-21,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-01,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-02,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-03,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-04,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-05,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-06,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-07,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-08,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-09,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-10,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-11,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-12,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-13,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-14,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-15,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-16,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-17,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-18,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-19,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-20,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-21,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-22,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-23,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-24,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-25,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-26,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-27,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-28,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-29,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-30,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-31,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-32,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-33,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-34,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair
+Arapli,Ara-34-35,UNIT_CODING_HOLD,Original workbook numeric cells preserved; no concentration repair

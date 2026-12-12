@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "counts": {
+    "parent_manifest": 26,
+    "source_field_matches": 1971,
+    "positive_denominators": 448,
+    "target_bounds": 8512,
+    "fold_evaluations": 672
+  },
+  "candidates": 2128,
+  "training": 6048,
+  "folds": 672,
+  "summary": 96
+}

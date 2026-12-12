@@ -1,0 +1,114 @@
+{
+  "source_archive_integrity": {
+    "ENV16 evidence container": {
+      "sha256": "fd4dca20620812fd5d54c9974124d0bd3c59d19071f1e6cf7b057b085412ded6",
+      "manifest_payloads": 9
+    },
+    "Sahab_FuzzyJoint_20261210_PRIVATE": {
+      "sha256": "5c09ccf44441e5724eca4ec4a5f8940a0729adde0852233f7a2f96a425474a26",
+      "manifest_payloads": 7
+    },
+    "Sahab_FuzzyLOSO_20261211_PRIVATE": {
+      "sha256": "2d5cf847a861aa01dacead986ce76d62b70216a21d4e63c1736a0a070cac11b1",
+      "manifest_payloads": 16
+    },
+    "Sahab_FuzzySampling_20261211_PRIVATE": {
+      "sha256": "e87832f62fa693b314e7edc07ba00cbfef77334be4150e542b14ce46b87ab011",
+      "manifest_payloads": 21
+    },
+    "Sahab_FuzzySign_Pilot_20261210_PRIVATE": {
+      "sha256": "34e890de5058b50e2c4410b369bb90e08cf162199bcae4b12e16dcb2a7c68802",
+      "manifest_payloads": 10
+    },
+    "Uncertainty parent": {
+      "sha256": "6238f93967434f94bbea4e5bf4cc28bc98a9c680f383342e73b426bb605c499e",
+      "manifest_payloads": 13
+    },
+    "PANGAEA parent": {
+      "sha256": "34f1598efd0647c56e389817c80d361386cced1fc35b36360b5fbe76235724d2",
+      "manifest_payloads": 26
+    }
+  },
+  "input_hashes": {
+    "whidbey_points.csv": "73be53d26487f62a562b4202aed3b6b31d5403f804cfe048750b72d9c17c7fb5",
+    "pooled_nominal_reference.csv": "e38747fe0e4092d8dadc4d07930a22c1ce67ca242ab350683bc9d8ba76246124",
+    "McKenzie-etal_2024.zip": "2e80c21d2162b9c87e7226e7d4088166d07d50fbf460ac4495aca20da55b9a00"
+  },
+  "variance_filter": {
+    "original_sha256": "c01228915eba7cd4dbb5d837b036d4bc3df51cbf92347b3309fe141ecdccf1a2",
+    "rows_before": 136,
+    "rows_after": 16,
+    "predicate": "frame in (Whidbey219, Whidbey217_strict)",
+    "values": "unchanged"
+  },
+  "script_comparison": [
+    {
+      "script": "uncertainty/run.py",
+      "original_sha256": "5bea3bece4d08e4eb5388eb824b54c2bb1834a20d1d0a4a1bbb86176565a21d9",
+      "staged_sha256": "4b9b26c980e2abb1f4c6a0e3866388a338702bc8c30d9c6990369eba7f59bfed",
+      "changed": true
+    },
+    {
+      "script": "uncertainty/verify.py",
+      "original_sha256": "4236ef6049bb9ee45cd760c40e0b291ebd6898f301c549241c4308305978cf89",
+      "staged_sha256": "ad8aef38f89044dde6e32e5ce1765d010fe4e8200af4d623024ed15cb9d440f6",
+      "changed": true
+    },
+    {
+      "script": "sign/run_fuzzy.py",
+      "original_sha256": "f58be2f311ec614a2b2f72675a6427646f83cb5f17b4c49f58053be5c3c340c5",
+      "staged_sha256": "26f70a9381e7c9258f89739af595d597c7989a13c6a457e480a48cb664271cf8",
+      "changed": true
+    },
+    {
+      "script": "sign/verify_fuzzy.py",
+      "original_sha256": "5bade1ca77a366adeead1fcdfb7e83e217d7421c3508dcc8ba0520da286b3210",
+      "staged_sha256": "4638ac17c8a2f3aa44a2ab1f31898ea4c2db86ffae3d02b8d89d23755dcf1bde",
+      "changed": true
+    },
+    {
+      "script": "joint/run_joint.py",
+      "original_sha256": "163dad50d7e9b70485697c5e9d7c12499b977ae4d231648707252c3a0458d9dd",
+      "staged_sha256": "83e51a1a6160237e01dd58e87c5251d451b08e6e1b030a1f72a3aff5dcfcb825",
+      "changed": true
+    },
+    {
+      "script": "sampling/run_sampling.py",
+      "original_sha256": "0a812aa1adc155fad8a5b22ee1a817feedeb04b96edb57a2bc844e308c8faa3c",
+      "staged_sha256": "4a0a3b938ef464ba7b9dcbc20e6dd1081cc697aab60c5d8c91cb69ced9580006",
+      "changed": true
+    },
+    {
+      "script": "sampling/verify_sampling.py",
+      "original_sha256": "95391d88d2cdcd75432db7d58393894e4644396b4cebb2c1516bcd15efd42a39",
+      "staged_sha256": "2e7e21c7d736e4335e777e646ddfad4b5cbcfe1d21c3c2c46ff6850512613ffd",
+      "changed": true
+    },
+    {
+      "script": "sampling/small_stratum_sensitivity.py",
+      "original_sha256": "9d0219bb5d0901038e1f9216585e0593e03b54292ceba6dd8e228a0a4eeef7e6",
+      "staged_sha256": "9d0219bb5d0901038e1f9216585e0593e03b54292ceba6dd8e228a0a4eeef7e6",
+      "changed": false
+    },
+    {
+      "script": "loso/parent_math.py",
+      "original_sha256": "3c7f4177e8758788c0c8e8e9b99561481fb75f305e871e752dfd4e0d6d676705",
+      "staged_sha256": "3c7f4177e8758788c0c8e8e9b99561481fb75f305e871e752dfd4e0d6d676705",
+      "changed": false
+    },
+    {
+      "script": "loso/run_transfer.py",
+      "original_sha256": "9bdcf67efa61cc1d064cfbacbb2a1f6947714374a1dfbf5dc3175b6ad5107fb5",
+      "staged_sha256": "a7561a632b854801d81acad893c755a1e38e5e343765def4ebefcdef792793d0",
+      "changed": true
+    },
+    {
+      "script": "loso/verify_transfer.py",
+      "original_sha256": "42abbcb866c94e15264d7d7210a1a41aa571c0bc9fae24c57d7991470ffecf98",
+      "staged_sha256": "2ebd2a04c61e064f452d384003224d36ac139200856e07bfe15219273b8edca3",
+      "changed": true
+    }
+  ],
+  "original_expected_files": 23,
+  "scope": "No original mixed archive embedded. Original parent hashes retained as lineage only. All science bodies unchanged; patch is input access and packaging QA only."
+}

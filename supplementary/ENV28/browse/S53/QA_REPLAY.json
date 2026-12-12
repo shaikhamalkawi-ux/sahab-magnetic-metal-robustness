@@ -1,0 +1,18 @@
+{
+  "archive_inputs_sha_crc": "3/3",
+  "source_members": 45,
+  "clean_replay_identical_outputs": 9,
+  "output_sha256": {
+    "strata_members.csv": "23973997838eb6da4e60bad2ae7e0bd51175e35100462fffb0364acd693fd351",
+    "summary.json": "94d0f07c4db03e547daadafab7fdd7bbba904f4a5e1b86b6efed382ed5bb9a57",
+    "admission_row_register.csv": "d50204b2c1732eb3a49641deb454b2e296d31526c3d24d63613db7447349fc77",
+    "mixture_ranges.csv": "7a7ae19dce9a9e7f069778cf8cee517197f74e13b0c5928dd6bfdc1fb42fe937",
+    "deliktas_matched_points.csv": "eca926c1dcb4120c834ebf268072d05a043a42c021c49cf5cb4a7ac514e8511e",
+    "variance_results.csv": "c01228915eba7cd4dbb5d837b036d4bc3df51cbf92347b3309fe141ecdccf1a2",
+    "arapli_unmodified_coding_audit.csv": "6f7e651fa857f5b3eacc81e01698677ad9396376fad142c09d54ccb5dc7e3641",
+    "endpoint_correlations.csv": "34fb55ee5f767d73279f189473516de14df63daee1a292ed011eb589c05a5447",
+    "whidbey_points.csv": "73be53d26487f62a562b4202aed3b6b31d5403f804cfe048750b72d9c17c7fb5"
+  },
+  "scientific_scope": "retrospective measured sediment point tables; not laboratory/field validation of Sahab extraction",
+  "python": "3.13.5"
+}

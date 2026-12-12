@@ -1,0 +1,7 @@
+{
+  "independent_exact_enclosure_checks": 96,
+  "sign_classifications": 96,
+  "feasible_exact_witnesses": 76,
+  "source_sha256": "2e80c21d2162b9c87e7226e7d4088166d07d50fbf460ac4495aca20da55b9a00",
+  "scope": "Independent algebraic implementation; not independent human or metrological validation."
+}

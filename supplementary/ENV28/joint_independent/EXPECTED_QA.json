@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "raw_numeric_fields_exact": 2409,
+  "raw_records": 219,
+  "gram_residual_checks": 6,
+  "joint_exact_endpoints_matches": 360,
+  "nominal_vertex_containment_exact": 600,
+  "minimum_mixture_norm_lower": 30.691341056629508,
+  "scope": "Independent implementation of the same conditional enclosure, not exact extrema or physical calibration; no new measured data."
+}
