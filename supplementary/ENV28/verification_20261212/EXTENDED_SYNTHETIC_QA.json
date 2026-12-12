@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scope": "new synthetic checks only",
+  "result2": {
+    "geometries": 200,
+    "nonconstant_vectors": 600,
+    "sharp_witness_cases": 200
+  },
+  "result3": {
+    "relabelled_order_pairs": 5913,
+    "crossing_sets": 695482
+  }
+}

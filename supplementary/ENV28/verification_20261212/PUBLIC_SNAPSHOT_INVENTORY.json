@@ -1,0 +1,578 @@
+[
+  {
+    "path": "README.md",
+    "size": 3126,
+    "sha256": "7c20631d5fdb8d7a1ca9fe24dee6c52f1964a9e9ec75945963abbec200aaa691",
+    "git_sha": "6a62d01c3ef9acf116d3793583fedd49d58ed10c"
+  },
+  {
+    "path": "supplementary/ENV28/CONTRIBUTIONS.md",
+    "size": 5121,
+    "sha256": "854f1faf7dd8f306ad8f62b6857d79d44bf19af5f0138e668fbbc0a0b1f95f06",
+    "git_sha": "ff045d5aee9b55068ed29facf9c5fd24b947ea46"
+  },
+  {
+    "path": "supplementary/ENV28/README.md",
+    "size": 5163,
+    "sha256": "b0ac79c7e919a73d8449dff6a43607cd3672a3ad4ac14f8b8d1a57ef5a354c77",
+    "git_sha": "6739a88def65a55166574776ae691d941ade4bc8"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/PROTOCOL.txt",
+    "size": 2797,
+    "sha256": "da2a2692ced9d8590064039a15f9322956179d8cb30ea975858715d773aa90df",
+    "git_sha": "7f39a6782d56b85d1bac1613d7595aaa244a7731"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/QA_REPLAY.json",
+    "size": 1153,
+    "sha256": "aed4bb5b0b8b20cf3ce60187032ba269421f91720810cb75dc5d670f02a47243",
+    "git_sha": "7798f3d04b0ca7966c3a2aa476bf8ccf9d37c727"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/README_STAGED.txt",
+    "size": 1243,
+    "sha256": "8ee3b53dcec57556e5578946db1b838b0f7d2e4c65cb2892d727cf88f97ff56b",
+    "git_sha": "105205abc5c0dee6f85b1825a9a1d8d079abc59b"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/SHA256SUMS.txt",
+    "size": 1940,
+    "sha256": "f9208ab8bfc8880207e1666301a2228a609957d6d8b23b64dfb72559f5003265",
+    "git_sha": "69879e4589d4b446569a26eab4a2d8b8f032a9f7"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/SOURCE_ADMISSION.csv",
+    "size": 1671,
+    "sha256": "e2c1146df84bcf47cba40f2e64fda9fb7761339629723c76e5577804dd67abf9",
+    "git_sha": "e3212c7a8756780f1913d8800ad08323d4f56a2a"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/SOURCE_ATTRIBUTION.txt",
+    "size": 2158,
+    "sha256": "9f901727bd2b225b39922b1789025f3214f990537734563bf180741eaa93b319",
+    "git_sha": "bee3918e92626db2aedb1d79687bfdf39204d548"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/SOURCE_ATTRIBUTION_ADDENDUM.txt",
+    "size": 580,
+    "sha256": "cac9129edd43c4f0bca834d8661dff6d3b206143c5d6b5ad60cbbcc3d0ad596a",
+    "git_sha": "310cda0e2a767abf21f364ae5694d18b90814533"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/SOURCE_MEMBER_MANIFEST.csv",
+    "size": 5688,
+    "sha256": "9989253815499e04c9d998b3bfc5f7f384c57e9df992589b58b87e1b1167d413",
+    "git_sha": "854ffbce2563016badec44ee64be325d5dbadc86"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/outputs/admission_row_register.csv",
+    "size": 66557,
+    "sha256": "d50204b2c1732eb3a49641deb454b2e296d31526c3d24d63613db7447349fc77",
+    "git_sha": "2ee5c418ba0cde842ce78d9666df3911e10de750"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/outputs/arapli_unmodified_coding_audit.csv",
+    "size": 25822,
+    "sha256": "6f7e651fa857f5b3eacc81e01698677ad9396376fad142c09d54ccb5dc7e3641",
+    "git_sha": "7179ea57d1d2dea4edf9d62e60145e24e47bcdb0"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/outputs/deliktas_matched_points.csv",
+    "size": 13761,
+    "sha256": "eca926c1dcb4120c834ebf268072d05a043a42c021c49cf5cb4a7ac514e8511e",
+    "git_sha": "e7f05d6c5c9fc8607b5c8c1675676f776b1626cb"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/outputs/endpoint_correlations.csv",
+    "size": 5313,
+    "sha256": "34fb55ee5f767d73279f189473516de14df63daee1a292ed011eb589c05a5447",
+    "git_sha": "d0973ea1aba781f81cad2045d22735960d7199b8"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/outputs/mixture_ranges.csv",
+    "size": 4366,
+    "sha256": "7a7ae19dce9a9e7f069778cf8cee517197f74e13b0c5928dd6bfdc1fb42fe937",
+    "git_sha": "ae36f1f12c7d357e513a2d5b39998ef935082b7b"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/outputs/summary.json",
+    "size": 12410,
+    "sha256": "94d0f07c4db03e547daadafab7fdd7bbba904f4a5e1b86b6efed382ed5bb9a57",
+    "git_sha": "58c6d469a472bea37409b8121626d5f736be5849"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/outputs/variance_results.csv",
+    "size": 18395,
+    "sha256": "c01228915eba7cd4dbb5d837b036d4bc3df51cbf92347b3309fe141ecdccf1a2",
+    "git_sha": "44469501c7c87bac5f1f6762da6d8955b7830203"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/outputs/whidbey_points.csv",
+    "size": 52328,
+    "sha256": "73be53d26487f62a562b4202aed3b6b31d5403f804cfe048750b72d9c17c7fb5",
+    "git_sha": "a0d92613cb6888c93347872fa44df9dc5af56a0a"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/requirements.txt",
+    "size": 27,
+    "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+    "git_sha": "871c966c09f89af68c058514f0f7ecce9f1578d3"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53/run_all.py",
+    "size": 13369,
+    "sha256": "e7ff209a4070e9cecca529c8edb105b9613e3df42ab43cdd7809dd94a4c5d1f8",
+    "git_sha": "95a1777b9e977b8fceae9a77d30a53ff51bc85b5"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53_Arapli/EXPECTED_OUTPUT_SHA256.json",
+    "size": 180,
+    "sha256": "c2685114caaa0d84b174c9c8936319f866420bdaf751828f26c480d63eb4fdbf",
+    "git_sha": "0b7f8fe37b6e73639f96ae739c5b5f38dd6c3717"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53_Arapli/PROVENANCE.json",
+    "size": 851,
+    "sha256": "6a22c3209d39affa5e3d8faee2259297a380d2421dbaccc39a51768e26753d19",
+    "git_sha": "ca1bf144c1ac14cb26a642500e22a0b3722e6349"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53_Arapli/README.txt",
+    "size": 777,
+    "sha256": "0527ee493bb1f5cb55da94e21767b3f45ec6dc77508c3cfa74f28369e4ad07ce",
+    "git_sha": "deeac753c2ddbb8c3ccd180b563822d85042c81e"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53_Arapli/REPLAY_QA.json",
+    "size": 393,
+    "sha256": "9d09beaf3919fbf1d82a3f8f9207acda22af9ff5c11acfa604c18d4585cabecb",
+    "git_sha": "2eaa00a08a4c3bb8dfef5c431098eb4d04a0d400"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53_Arapli/SHA256SUMS.txt",
+    "size": 1052,
+    "sha256": "ce1a12f317c82a391ae0bb833991b68c9955fceb1ac562dbc41fec833d0c6cbb",
+    "git_sha": "99dd63a574696255971aecc8b01009a554e68b6f"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53_Arapli/SOURCE_ATTRIBUTION.txt",
+    "size": 949,
+    "sha256": "04bae48236586bf259a14b7e42831920728fd46b3a7629b261dce2773cfdbc7d",
+    "git_sha": "5861bfff0abaf1c5006549cbb51f354d8791524b"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53_Arapli/check_sources.py",
+    "size": 6803,
+    "sha256": "4bfcccdaaef79a485c0910b89cc14de1d1464f91edc7ccdc44eaf04353e0fb10",
+    "git_sha": "0e2fa1a5fd26c8c6209c50b3b8b46c63189cc95f"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53_Arapli/reference_outputs/PHYSICAL_CROSSWALK.csv",
+    "size": 30155,
+    "sha256": "e5f5ad58ffcbad522ddcb25b08d3ea19e4fcea0420da2c0f1666f0e16cea3ce6",
+    "git_sha": "8d001eae4b4ee501f9a27399f94cc60baac89dba"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53_Arapli/reference_outputs/QA.json",
+    "size": 3055,
+    "sha256": "00df37c307c11437d62da02a3f67fc12774c27c0da9ca82586cb9f13e3c929d0",
+    "git_sha": "14d95abb96636ee7466c7a12d4e94b7cb7c4aebd"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S53_Arapli/run_all.py",
+    "size": 734,
+    "sha256": "144214e975166ae80476864fadd81069047a04b8c90a99f0cca977487363b7b6",
+    "git_sha": "49eb2699bbb055e1c40085ea5175767bb09e06dd"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/ADAPTER.patch",
+    "size": 11384,
+    "sha256": "b6671f2f6f4ee14c9ae1b72dafaefcfae855220e1a74262775c42968818f1989",
+    "git_sha": "0110393d9c69d39b5970471ead86efff98471f8d"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/EXPECTED_OUTPUT_SHA256.json",
+    "size": 2379,
+    "sha256": "a98e0b7642a2600db878a26ff2b43a052a88f9f4dc4362defcf59d5cfb956050",
+    "git_sha": "d88a3ef9a1e6f550b8d29238218aee971cea40c8"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/MANUSCRIPT_DISPLAY_QA.json",
+    "size": 87,
+    "sha256": "7fdfb7a06cfb51ad9b82be870c2fe6e2e1c782d7f25651f20edcff555173a9a7",
+    "git_sha": "9619f6b93b7e286f3380f2941374bb992d0444e4"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/PROVENANCE.json",
+    "size": 4832,
+    "sha256": "052f8ecdc2fb0fc6ef3edd62086bb3e486279da04461239ac2f2ab82bb1aa280",
+    "git_sha": "074c64086ae8afda92652ad92ced585e4faefec2"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/README.txt",
+    "size": 1309,
+    "sha256": "040b2b54d5f98765a9254cc77350b59825ca7cda874a859400f2830f0e3b1258",
+    "git_sha": "5d867acc87c514b6cc52bd3f5d0acc6a60060218"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/SHA256SUMS.txt",
+    "size": 5191,
+    "sha256": "91a30c985d43e13e25a24332945280d85c5389d3403b574710221e47990a8273",
+    "git_sha": "4a3576076fe74f1c5946f229201a68320422fb33"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/SOURCE_ATTRIBUTION.txt",
+    "size": 968,
+    "sha256": "44303611cd05cae0b046c8ef4dd9da407c0c9c78c23d41f33affa076a1ce318b",
+    "git_sha": "5dec39edbb2af8bae3cc2b528be5c72ea9a83eea"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/STAGED_LOSO_QA.json",
+    "size": 270,
+    "sha256": "cbda60622acc0d9b9748526932d0527c74c61ab1b41c5cfa2005c197eb3483b3",
+    "git_sha": "a6faa268bc82cc4d5cb317493e0609d70aecd1c5"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/STAGED_REPLAY_QA.json",
+    "size": 5271,
+    "sha256": "3af0ca35aebd3f908870c1ab6a7d0af7cff21a3457617edfd73d39bfd4f5bacb",
+    "git_sha": "a1a20559983e12ff0d416af28addbcaa811b95cb"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/inputs/pooled_nominal_reference.csv",
+    "size": 2607,
+    "sha256": "e38747fe0e4092d8dadc4d07930a22c1ce67ca242ab350683bc9d8ba76246124",
+    "git_sha": "bec1d63f56b75697c47049c3ced1e631bc6b5b5f"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/inputs/whidbey_points.csv",
+    "size": 52328,
+    "sha256": "73be53d26487f62a562b4202aed3b6b31d5403f804cfe048750b72d9c17c7fb5",
+    "git_sha": "a0d92613cb6888c93347872fa44df9dc5af56a0a"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/joint/PROTOCOL.txt",
+    "size": 2466,
+    "sha256": "798aea675ff38c06fa391a2a748026285bf7e5ca383bc8db1e03af9eec9a6322",
+    "git_sha": "5304e614c1247c44d0949d64d20da4ea85ffe61a"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/joint/run_joint.py",
+    "size": 5562,
+    "sha256": "83e51a1a6160237e01dd58e87c5251d451b08e6e1b030a1f72a3aff5dcfcb825",
+    "git_sha": "b7f804aab458d96036d9f63123221fc948acb08c"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/loso/PROTOCOL.md",
+    "size": 2650,
+    "sha256": "573b46fbcc6239098b758cd3647541a8897a1cd3e8a20f309cf9f9f6daec3bd6",
+    "git_sha": "06b635c04aaa0beaa0cbb335cec00358674e1745"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/loso/parent_math.py",
+    "size": 2667,
+    "sha256": "3c7f4177e8758788c0c8e8e9b99561481fb75f305e871e752dfd4e0d6d676705",
+    "git_sha": "a0f3cf77de105241c47ce98f64a5763d054909da"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/loso/run_transfer.py",
+    "size": 6924,
+    "sha256": "a7561a632b854801d81acad893c755a1e38e5e343765def4ebefcdef792793d0",
+    "git_sha": "b25f1bf6049a2b3621ec4b4b44326600de4908ba"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/loso/verify_transfer.py",
+    "size": 7362,
+    "sha256": "2ebd2a04c61e064f452d384003224d36ac139200856e07bfe15219273b8edca3",
+    "git_sha": "762d48b551826a3da09e1c4ce37200e6a1fa5382"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/joint/JOINT_CORRELATION.csv",
+    "size": 125471,
+    "sha256": "f8844148bf99a8872d9fdd77a0b47a64cf8b33a2ad0bfffc5237108ff6915c7a",
+    "git_sha": "0646f14ba401675640c8602f31f733a53131832d"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/joint/JOINT_QA.json",
+    "size": 55,
+    "sha256": "43532341cf14dc3e74b01deccc5907b82495e36506a7c8bf9d3cd51f87ddd9fa",
+    "git_sha": "60ec64b72c4d4b8fe2d0f38e1bf602fa742718b5"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/loso/outputs/INDEPENDENT_QA.json",
+    "size": 319,
+    "sha256": "650cd68f532529dfc7e72c4a2a7effd33463b2c2041ed02a86a8fecef93a323c",
+    "git_sha": "c75a069bcbab59cbb2eb7fd470d1d55f0e952eb7"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/loso/outputs/QA.json",
+    "size": 267,
+    "sha256": "c117974b4d55725522935331bda207ac8aabea9c2d2a52e23986e49069711f2a",
+    "git_sha": "7c165f53fbd8aec16a13ab7acd5c4c8989579f9b"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/loso/outputs/summary.csv",
+    "size": 8949,
+    "sha256": "31e74cb36ed290da94b55a84afacba6fbc6b108d7a15724647867f4e7d6f3120",
+    "git_sha": "6ca1e6c25b2ff9320b521100cbd4e96f58978e4b"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/sampling/outputs/INDEPENDENT_QA.json",
+    "size": 253,
+    "sha256": "5c4cd8ca46f23eb6581ffa7ac948579e35ba0d70d802b17ae60a49fe3ccb65f6",
+    "git_sha": "06f61f44392c61fa447777233211dc7475ea8f6c"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/sampling/outputs/QA.json",
+    "size": 304,
+    "sha256": "43c0c74a8236cd81ae0d62cbcb84c117a7b386e5eae00e31d33a4ead7a5a5145",
+    "git_sha": "a72d7abd528294b11cefe95765d7f4ef1e895660"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/sampling/outputs/decision_summary.csv",
+    "size": 39571,
+    "sha256": "bef6e34b09efe2192bb9a6a8cc2e6d6de71eb7743e1ccd6316d85df5d1fc4711",
+    "git_sha": "152945ffe668799f4dd004240b33b330188b8a5d"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/sampling/outputs/eligible_geometry.csv",
+    "size": 47779,
+    "sha256": "aa205206442e04caefe98e9b0b70e07d48f32d366da35905456434f3e7177a61",
+    "git_sha": "a9e7b32113085558abdceeb8ca5d073c93a1332d"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/sampling/outputs/small_stratum_sensitivity.csv",
+    "size": 36243,
+    "sha256": "fa46968723dc2d7c981a2e9a8e3d6dc6f46dfe5b87a18ed2be93e4175fdd9dbc",
+    "git_sha": "1f0c45ba99f866e2d007b456a97299b549658718"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/sign/ALPHA_CUTS.csv",
+    "size": 63722,
+    "sha256": "d6da29f8fd8bfc8bc876f5929be71683a0e0dfb103e286435d6d0a6a5451160b",
+    "git_sha": "d7b11b67407f96993480360a864e25dee393a6fb"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/sign/INDEPENDENT_QA.json",
+    "size": 250,
+    "sha256": "f57fbfce519d0f2b5f50d28677dfd864923bd902a6d5f33d7f03a0787f79a35c",
+    "git_sha": "3a9144fd22370074a355305d8146e80f92b6f5ad"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/sign/NECESSITY_BOUNDS.csv",
+    "size": 6060,
+    "sha256": "2f49cf9fe5e7496a895e00767b017baa23f26c68adc34dc3e3f18c104f5eacb8",
+    "git_sha": "ff5714146b6b554b7286b9150a2f1196331a0482"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/sign/QA.json",
+    "size": 359,
+    "sha256": "2b86863f7f79063b675894e8f6102b34cd8912210e4eb8ad1c0328d1665be0ad",
+    "git_sha": "10d77065cd108c7ba7b97f7854059266ddd175ee"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/uncertainty/INDEPENDENT_QA.json",
+    "size": 300,
+    "sha256": "3adc97dbadc5b1bf39ee4e489c2db28676dcc67f61d9e825fb210f3de2a35034",
+    "git_sha": "94c0b8613981d8e0c39373a9ed639db7c8da54c6"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/uncertainty/QA.json",
+    "size": 277,
+    "sha256": "56fb0e572c5bf9eeea3e30da0243b3a8f203d697c4061e3b5ebd67b838e76f12",
+    "git_sha": "b4cf3d099aaeefaeb2eb650b5a207c20edcbb65c"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/reference_outputs/uncertainty/SIGN_BOUNDS.csv",
+    "size": 31575,
+    "sha256": "1fd98da1665a5ab88cdcf2f85f83f69d2cfc1c85b3955647de479eaad7ab6649",
+    "git_sha": "5946e1005e7372521041fdc5ac8d24c71739a321"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/run_all.py",
+    "size": 3128,
+    "sha256": "eecb4ec75a8c4f2a24da8cc3eb04f6e6aa3c30c31b3ec558c6204a70069dd113",
+    "git_sha": "4eed1964977b78b9c7cb38e16fee604a62f5deec"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/sampling/MODEL_AND_PROOF.md",
+    "size": 7339,
+    "sha256": "4995d5cd4b806b236a61b0052cb5902b1ed9e79bccda3718bd203e7bc00ff20f",
+    "git_sha": "dddf23c238917b098f66b1a976aeebcc4205dc50"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/sampling/PROTOCOL.txt",
+    "size": 1837,
+    "sha256": "4bd1e76a95a6eda0d698c98ae5516edce3769f8fe5ac9b7654f36288c61ffb1e",
+    "git_sha": "82e052e2fe43678f3ad8ec35746f5c8cee921d7d"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/sampling/run_sampling.py",
+    "size": 8773,
+    "sha256": "4a0a3b938ef464ba7b9dcbc20e6dd1081cc697aab60c5d8c91cb69ced9580006",
+    "git_sha": "9ddc9aa81c512a0f0dbfd2510b40fcd4550330f7"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/sampling/small_stratum_sensitivity.py",
+    "size": 1640,
+    "sha256": "9d0219bb5d0901038e1f9216585e0593e03b54292ceba6dd8e228a0a4eeef7e6",
+    "git_sha": "9e5432416cf7f7e1dcd73ca6f3defc68511c932a"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/sampling/verify_sampling.py",
+    "size": 6158,
+    "sha256": "2e7e21c7d736e4335e777e646ddfad4b5cbcfe1d21c3c2c46ff6850512613ffd",
+    "git_sha": "ce9df6b19245a90a131dbe81b41ec4689244edf0"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/sign/PROTOCOL.txt",
+    "size": 3649,
+    "sha256": "ae5224d0651f13b8370d37adc811fc0ad7a5ebe670efec86f8dc5d2964bcb226",
+    "git_sha": "d4a2035306611c47985d7946f03befa19d4a631b"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/sign/run_fuzzy.py",
+    "size": 6251,
+    "sha256": "26f70a9381e7c9258f89739af595d597c7989a13c6a457e480a48cb664271cf8",
+    "git_sha": "b457583957188d31bc84b383104fcb3f42ad1846"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/sign/verify_fuzzy.py",
+    "size": 4179,
+    "sha256": "4638ac17c8a2f3aa44a2ab1f31898ea4c2db86ffae3d02b8d89d23755dcf1bde",
+    "git_sha": "9dce6fa06047b5adc6b40f3117bd4f9c4172ab2a"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/uncertainty/PROTOCOL.txt",
+    "size": 1253,
+    "sha256": "59af036ee6a37f3250bf92a092bbabbd87f0771803564d480ddd1e8358788250",
+    "git_sha": "4722231cab84c73aa9cafc27f5a14fa8de60fc21"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/uncertainty/run.py",
+    "size": 5124,
+    "sha256": "4b9b26c980e2abb1f4c6a0e3866388a338702bc8c30d9c6990369eba7f59bfed",
+    "git_sha": "1f9ed151aa09b8ffb2404d5540cd23ee94ef7934"
+  },
+  {
+    "path": "supplementary/ENV28/browse/S54/uncertainty/verify.py",
+    "size": 4038,
+    "sha256": "ad8aef38f89044dde6e32e5ce1765d010fe4e8200af4d623024ed15cb9d440f6",
+    "git_sha": "6f29a137222ba3837adde89fb4df524a61dca43c"
+  },
+  {
+    "path": "supplementary/ENV28/joint_independent/EXPECTED_QA.json",
+    "size": 386,
+    "sha256": "d33914abfa4142823903bf83e5cd3e44fa4646c214f9a65ff71ef25492b96287",
+    "git_sha": "e3e5a846b1af723fc913c6b827e50fd7d9711b38"
+  },
+  {
+    "path": "supplementary/ENV28/joint_independent/run.py",
+    "size": 870,
+    "sha256": "3b029ee00b69b2b33f838955f113ea55f25b30df39758f58883e4479d2fc4e4f",
+    "git_sha": "ff984c41d399ea20614267876ce11893bd6d6e82"
+  },
+  {
+    "path": "supplementary/ENV28/joint_independent/verify_joint.py",
+    "size": 6235,
+    "sha256": "7c3f922b136ee3be8d86cbc594691f0b4bb32d02c3bf16df91b31ed17c99afd6",
+    "git_sha": "34fb5b96242afb1788e6a6baa8e884d4559c9283"
+  },
+  {
+    "path": "supplementary/ENV28/mathematics/ENV25_archived_edge_QA.json",
+    "size": 472,
+    "sha256": "22d99b723c8d794644c00eadd2ba6d0abc3bbee0bf214b1831337a3ebfd270ae",
+    "git_sha": "91950d76679b4fd14252e569941a2bb24ff1058d"
+  },
+  {
+    "path": "supplementary/ENV28/mathematics/README.md",
+    "size": 3907,
+    "sha256": "ef820717495c82dbb595ba1e641cddfd8f2f0ba2e9b22d1700467be8d4f4d43e",
+    "git_sha": "3b37b03be080f53cce7da689678ce12cc54c0c23"
+  },
+  {
+    "path": "supplementary/ENV28/mathematics/verify_synthetic_examples.py",
+    "size": 1851,
+    "sha256": "ac0c0a0abedd5dbe31d36c9e316fcf6446aabd3b2255c003360c81edb9b3021f",
+    "git_sha": "2ac301776c3a6f818519c4302c27dcd6623fcbd6"
+  },
+  {
+    "path": "supplementary/ENV28/open_source_replays/S54_parts/S54_replay.zip.part01",
+    "size": 1500000,
+    "sha256": "bf825a32def397f9522b4b5d603a92397748993f405bb6b7726050708f460f6a",
+    "git_sha": "1e5ddb3863096282330bd5658639ddfdca3670ad"
+  },
+  {
+    "path": "supplementary/ENV28/open_source_replays/S54_parts/S54_replay.zip.part02",
+    "size": 1500000,
+    "sha256": "a6a6d9deaa51e1a7cf62fd23d188176689e83836cf24e3274ef9b6e0cdfecddd",
+    "git_sha": "4cf5d3eabe86ab342ea49929a717e41d26dac5fc"
+  },
+  {
+    "path": "supplementary/ENV28/open_source_replays/S54_parts/S54_replay.zip.part03",
+    "size": 1500000,
+    "sha256": "dec95bfb0117c904c1a7de7a1d5152dc2932402ecc73b6febab3bc5ac999da2e",
+    "git_sha": "157b426bc5207a3adb393759113b54b44c37157f"
+  },
+  {
+    "path": "supplementary/ENV28/open_source_replays/S54_parts/S54_replay.zip.part04",
+    "size": 1500000,
+    "sha256": "7b2405b162ef9413d2b5e8e78ae232c7ed17ffe0e62e466cd58e605c5ce57573",
+    "git_sha": "dbc07083fcceb22f6b50781e2badc2cb048a4cff"
+  },
+  {
+    "path": "supplementary/ENV28/open_source_replays/S54_parts/S54_replay.zip.part05",
+    "size": 1500000,
+    "sha256": "b6d09e7875711cb7eced88b2b352d291e760f9ab8f7d5d646bb219dd6eed2335",
+    "git_sha": "c870520961f6194ef5c60209c08f2ba3bb84dea4"
+  },
+  {
+    "path": "supplementary/ENV28/open_source_replays/S54_parts/S54_replay.zip.part06",
+    "size": 1500000,
+    "sha256": "35fbab28674a185d4fecc570e78777042dc1b8888207c383a0d85412e80d68ed",
+    "git_sha": "9e23b74ac7cb1dd47c6959bb8470a3199688f8a3"
+  },
+  {
+    "path": "supplementary/ENV28/open_source_replays/S54_parts/S54_replay.zip.part07",
+    "size": 1500000,
+    "sha256": "3cc1cc722b3d48af45cc8c7adc49f73f70f3a5ee6f43117364b784f1bc68bcf6",
+    "git_sha": "a3470da0e5cb46385c76e2eab53aca52f12928ce"
+  },
+  {
+    "path": "supplementary/ENV28/open_source_replays/S54_parts/S54_replay.zip.part08",
+    "size": 1500000,
+    "sha256": "ddf6c0c563b3e0b29e60efff0f1f78080e9c4548b41375101deeedcc7e8770d7",
+    "git_sha": "21138c028fbfecf5c295310a2ede6098bca5cbfc"
+  },
+  {
+    "path": "supplementary/ENV28/open_source_replays/S54_parts/S54_replay.zip.part09",
+    "size": 483805,
+    "sha256": "f7506a8b9f1bbcffa3933a05dbf02c6b9455fc7154e1c3ba7a34b104bf495541",
+    "git_sha": "a85ad2d06d014d28093fcdcb638008c2151ab790"
+  },
+  {
+    "path": "supplementary/ENV28/open_source_replays/S54_parts/manifest.json",
+    "size": 2207,
+    "sha256": "3e534ab50e6a7771804e117a412f770c22bfd47cdc664a74b8d0eadd2d9a4fbb",
+    "git_sha": "f0354cc37807b7d6b12d7399369e0e5a744d71c9"
+  },
+  {
+    "path": "supplementary/ENV28/open_source_replays/Sahab_ENV17_S53_Arapli_Coding_Audit_STAGED.zip",
+    "size": 411219,
+    "sha256": "a1bc61e36f7076ed5ca8a71cc66f848508bb434dce80784b075f8ca575429be4",
+    "git_sha": "7a6abb7ebe785243c716a3b735a3d9b5289ddcdd"
+  },
+  {
+    "path": "supplementary/ENV28/open_source_replays/Sahab_ENV17_S53_PublicSource_Replay_STAGED.zip",
+    "size": 565368,
+    "sha256": "71a51ec26981ed90073622879b58df59a292fa8011d541990da6421509bed4fa",
+    "git_sha": "8719fa753787b7714ecb4ed8a86c8bb12ea70df0"
+  },
+  {
+    "path": "supplementary/ENV28/verify_public_snapshot.py",
+    "size": 2622,
+    "sha256": "2eac2b4a47e659a5d0ebd5cc65f251ab83f13aedc688c462bb3e39d1b60e9ebf",
+    "git_sha": "fdb40ee57f17dd5fcb23fe89977b569d366158aa"
+  }
+]
