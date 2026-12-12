@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "raw_matches": 2409,
+  "positive_denominators": 708,
+  "parent_upper_checks": 420,
+  "inherited_upper_used": 70,
+  "point_cases_exact": 140,
+  "endpoint_records": 708,
+  "exact_tangent_certificates": 350,
+  "upper_improved": 350,
+  "lower_improved": 263,
+  "srs": 288,
+  "objective_records": 531,
+  "archived_site_endpoint_parity": 112,
+  "synthetic_grid_inequalities": 5265,
+  "scope": "Standalone exact verification of emitted bounds and witnesses, not independent human/lab validation. Old upper recomputed; inherited lower witness improvement checked and baseline site parity checked."
+}

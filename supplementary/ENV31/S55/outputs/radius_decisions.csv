@@ -1,0 +1,9 @@
+eta,method,certified_radius,witness_failure_radius,status,certified,witness_failed,unresolved
+0,S54-independent,37/20,,UNRESOLVED,38,0,3
+0,coupled,2,,RIGHT_CENSORED,41,0,0
+1/100,S54-independent,1,7/5,BRACKET,21,13,7
+1/100,coupled,5/4,13/10,BRACKET,26,15,0
+1/50,S54-independent,3/5,4/5,BRACKET,13,25,3
+1/50,coupled,3/4,4/5,BRACKET,16,25,0
+3/100,S54-independent,3/10,9/20,BRACKET,7,32,2
+3/100,coupled,2/5,9/20,BRACKET,9,32,0
