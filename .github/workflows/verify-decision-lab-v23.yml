@@ -1,0 +1,31 @@
+name: Decision Lab 2.3 standalone browser QA
+on:
+  push:
+    branches: [main]
+    paths:
+      - docs/decision-lab.html
+      - app/v23/**
+      - .github/workflows/verify-decision-lab-v23.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser test dependencies
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Direct offline file, Excel imports and numerical regression
+        run: python app/v23/test_standalone.py
+      - name: Ensure generated HTML did not change
+        run: git diff --exit-code -- docs/decision-lab.html
