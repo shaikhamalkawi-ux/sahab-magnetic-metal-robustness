@@ -1,6 +1,6 @@
 # Sahab — frozen scientific evidence and current Decision Lab
 
-Scientific results remain frozen at ENV30/S55 with the ENV31 correction. The current Mathematics manuscript is MATH03-P1; its content remains private. The public Decision Lab 2.5 release changes only the question-first user interface. No new empirical work, journal submission, acceptance or manuscript DOI is claimed. Public materials are limited to authorized code, public-source evidence and derived verification outputs. Restricted historical material, correspondence and the manuscript remain private.
+Scientific results remain frozen at ENV30/S55 with the ENV31 correction. The current private Mathematics manuscript is MATH03-P8 (editorial and reference-order closure following MATH03-P7); its content remains private. The public Decision Lab 2.5 remains the question-first interface for the same frozen scientific evidence, with the article title displayed in the application. P8 changes literature integration and reference numbering only, not the numerical engines, evidence, mathematical certificates or application outputs. No new empirical work, journal submission, acceptance or manuscript DOI is claimed. Public materials are limited to authorized code, public-source evidence and derived verification outputs. Restricted historical material, correspondence and the manuscript remain private.
 
 - [Open Decision Lab 2.5 — question-first guide](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/decision-lab-guide.html)
 - [Decision Lab 2.5 documentation](app/v25/README.md)
