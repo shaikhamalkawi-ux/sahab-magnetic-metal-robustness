@@ -1,8 +1,10 @@
-# Sahab — scientific closure (ENV31)
+# Sahab — frozen scientific evidence and current Decision Lab
 
-Scientific results are frozen at ENV30/S55, and the final author-review manuscript is ENV31. No new empirical work, journal submission, acceptance or manuscript DOI is claimed. Public materials are limited to authorized code, public-source evidence and derived verification outputs. Restricted historical material, correspondence and the manuscript remain private.
+Scientific results remain frozen at ENV30/S55 with the ENV31 correction. The current Mathematics manuscript is MATH03-P1; its content remains private. The public Decision Lab 2.5 release changes only the question-first user interface. No new empirical work, journal submission, acceptance or manuscript DOI is claimed. Public materials are limited to authorized code, public-source evidence and derived verification outputs. Restricted historical material, correspondence and the manuscript remain private.
 
-- [Open Decision Lab 2.4 (English, standalone HTML)](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/decision-lab-final.html)
+- [Open Decision Lab 2.5 — question-first guide](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/decision-lab-guide.html)
+- [Decision Lab 2.5 documentation](app/v25/README.md)
+- [Previous Decision Lab 2.4 (preserved)](https://shaikhamalkawi-ux.github.io/sahab-magnetic-metal-robustness/decision-lab-final.html)
 - [S55 exact replay and proof](supplementary/ENV31/S55/README.md)
 - [Download curated S55 reproducibility ZIP](supplementary/ENV31/S55/Sahab_S55_Public_Reproducibility.zip)
 - [Previous 13 contribution families](supplementary/ENV28/CONTRIBUTIONS.md) plus the fourteenth, coupled fixed-design variance certificates (S55).
